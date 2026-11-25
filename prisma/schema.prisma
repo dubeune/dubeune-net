@@ -1,0 +1,231 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  EDITOR
+  WRITER
+}
+
+enum ArticleStatus {
+  DRAFT
+  SCHEDULED
+  PUBLISHED
+}
+
+enum SectionKind {
+  HERO // one big lead story + side stories
+  GRID // magazine-style grid of cards
+  ROW // Netflix-style scrolling row of poster cards
+}
+
+enum SectionSource {
+  LATEST // newest published articles
+  CATEGORY // newest from one category
+  MANUAL // hand-picked articles, in order
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  name         String
+  passwordHash String
+  role         Role      @default(WRITER)
+  bio          String?
+  avatarUrl    String?
+  createdAt    DateTime  @default(now())
+  articles     Article[]
+  notes        Note[]
+  labels       Label[]
+}
+
+model Category {
+  id          String        @id @default(cuid())
+  name        String        @unique
+  slug        String        @unique
+  description String?
+  color       String        @default("#e50914")
+  articles    Article[]
+  sections    HomeSection[]
+}
+
+model Tag {
+  id       String       @id @default(cuid())
+  name     String       @unique
+  slug     String       @unique
+  articles ArticleTag[]
+}
+
+model Article {
+  id           String            @id @default(cuid())
+  title        String
+  slug         String            @unique
+  subtitle     String?
+  excerpt      String?
+  body         String            @default("") // sanitized HTML from the editor
+  heroImage    String?
+  heroAlt      String?
+  posterImage  String? // portrait image for Netflix-style cards (falls back to heroImage)
+  status       ArticleStatus     @default(DRAFT)
+  publishedAt  DateTime?
+  breaking     Boolean           @default(false)
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  authorId     String
+  author       User              @relation(fields: [authorId], references: [id])
+  categoryId   String?
+  category     Category?         @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  tags         ArticleTag[]
+  sectionItems HomeSectionItem[]
+  notes        ArticleNote[]
+
+  @@index([status, publishedAt])
+  @@index([categoryId])
+}
+
+model ArticleTag {
+  articleId String
+  tagId     String
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  tag       Tag     @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, tagId])
+}
+
+model Media {
+  id         String   @id @default(cuid())
+  filename   String   @unique
+  url        String
+  mimeType   String
+  size       Int
+  alt        String?
+  uploadedAt DateTime @default(now())
+}
+
+// The homepage layout builder: an ordered list of sections.
+model HomeSection {
+  id         String            @id @default(cuid())
+  title      String
+  kind       SectionKind       @default(ROW)
+  source     SectionSource     @default(LATEST)
+  categoryId String?
+  category   Category?         @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  limit      Int               @default(12)
+  position   Int               @default(0)
+  visible    Boolean           @default(true)
+  items      HomeSectionItem[]
+}
+
+model HomeSectionItem {
+  sectionId String
+  articleId String
+  position  Int         @default(0)
+  section   HomeSection @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  article   Article     @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@id([sectionId, articleId])
+}
+
+/**
+ * ------------------------- Resource library -------------------------
+ */
+
+enum LinkKind {
+  WEBSITE
+  YOUTUBE
+  PLAYLIST
+  ARTICLE
+  BLOG
+  HUB
+}
+
+// A creator / publisher: one card on the homepage.
+model ResourceSource {
+  id          String         @id @default(cuid())
+  name        String
+  slug        String         @unique
+  tagline     String?
+  description String
+  logoUrl     String? // real site logo first, line art when there is none
+  logoIsArt   Boolean        @default(false)
+  accent      String         @default("#e50914")
+  topics      String[]
+  position    Int            @default(0)
+  visible     Boolean        @default(true)
+  links       ResourceLink[]
+}
+
+model ResourceLink {
+  id          String         @id @default(cuid())
+  sourceId    String
+  source      ResourceSource @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  label       String
+  url         String
+  kind        LinkKind       @default(WEBSITE)
+  description String?
+  position    Int            @default(0)
+  notes       Note[]
+
+  @@index([sourceId, position])
+}
+
+/**
+ * ------------------------------ Notebook ------------------------------
+ */
+
+enum NoteKind {
+  TEXT
+  LIST
+}
+
+// Keep-style notes, private to their owner, usable as research for articles.
+model Note {
+  id         String        @id @default(cuid())
+  userId     String
+  user       User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind       NoteKind      @default(TEXT)
+  title      String        @default("")
+  body       String        @default("")
+  items      Json? // checklist: [{ id, text, done }]
+  color      String        @default("default")
+  pinned     Boolean       @default(false)
+  archived   Boolean       @default(false)
+  trashedAt  DateTime?
+  sourceUrl  String?
+  sourceName String?
+  linkId     String?
+  link       ResourceLink? @relation(fields: [linkId], references: [id], onDelete: SetNull)
+  labels     Label[]
+  articles   ArticleNote[]
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
+
+  @@index([userId, trashedAt, archived])
+  @@index([userId, updatedAt])
+}
+
+model Label {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name   String
+  notes  Note[]
+
+  @@unique([userId, name])
+}
+
+// Which notes an article was drafted from.
+model ArticleNote {
+  articleId String
+  noteId    String
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  note      Note    @relation(fields: [noteId], references: [id], onDelete: Cascade)
+
+  @@id([articleId, noteId])
+}

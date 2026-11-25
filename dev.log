@@ -1,0 +1,1165 @@
+
+> dubeune-net@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 385ms
+✓ Running next.config.ts took 36ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET / 200 in 494ms (next.js: 135ms, application-code: 359ms)
+ GET /admin 307 in 131ms (next.js: 54ms, application-code: 77ms)
+ GET /login 200 in 48ms (next.js: 13ms, application-code: 35ms)
+ GET / 200 in 212ms (next.js: 1.5ms, application-code: 210ms)
+  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: "\\\\?\\C:\\dev\\dubeune-net\\node_modules\\zod\\v4-mini").
+✓ Compiled in 118ms
+ GET / 200 in 87ms (next.js: 3ms, application-code: 85ms)
+ GET / 200 in 207ms (next.js: 1.1ms, application-code: 206ms)
+✓ Compiled in 140ms
+ GET /login 200 in 188ms (next.js: 1.9ms, application-code: 186ms)
+ GET / 200 in 256ms (next.js: 1.6ms, application-code: 254ms)
+ GET /login 200 in 22ms (next.js: 2ms, application-code: 20ms)
+✓ Compiled in 107ms
+ GET /login 200 in 36ms (next.js: 4ms, application-code: 32ms)
+ GET / 200 in 126ms (next.js: 2ms, application-code: 124ms)
+ GET / 200 in 241ms (next.js: 1.0ms, application-code: 240ms)
+ GET /login 200 in 20ms (next.js: 1.3ms, application-code: 19ms)
+✓ Compiled in 34ms
+✓ Compiled in 46ms
+ GET /login 200 in 367ms (next.js: 7ms, application-code: 360ms)
+ GET / 200 in 872ms (next.js: 1.4ms, application-code: 871ms)
+ GET / 200 in 417ms (next.js: 35ms, application-code: 382ms)
+ GET /login 200 in 23ms (next.js: 1.3ms, application-code: 22ms)
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_@auth_core_1tplxajacytne._.js:1182:30)
+    at async AuthInternal (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_@auth_core_1tplxajacytne._.js:2511:24)
+    at async Auth (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_@auth_core_1tplxajacytne._.js:350:34)
+    at async signIn (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\[root-of-the-server]__0z66jqv7z83k9._.js:358:17)
+    at async login (file:///C:/dev/dubeune-net/.next/dev/server/chunks/ssr/_0_bt5zmqvk5hu._.js?id=%5Bproject%5D/src/app/login/page.tsx+%5Bapp-rsc%5D+(ecmascript):39:9)
+    at async executeActionAndPrepareForRender (C:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:102:7916)
+    at async C:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:102:4545
+    at async handleAction (C:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:101:25072)
+    at async renderAppPage (C:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:323:4492)
+    at async doRender (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0fgpk111i82r2._.js:640:32)
+    at async responseGenerator (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0fgpk111i82r2._.js:1005:36)
+    at async AppPageRouteModule.handleResponse (C:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:367:94279)
+    at async handleResponse (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0fgpk111i82r2._.js:1099:36)
+    at async handleRequest (C:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0fgpk111i82r2._.js:1585:20)
+    at async DevServer.renderToResponseWithComponentsImpl (C:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1773:9)
+    at async DevServer.renderPageComponent (C:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1832:24)
+    at async DevServer.renderToResponseImpl (C:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1875:36)
+    at async DevServer.pipeImpl (C:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1289:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\dev\dubeune-net\node_modules\next\dist\server\next-server.js:340:17)
+    at async DevServer.handleRequestImpl (C:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1011:17)
+    at async C:\dev\dubeune-net\node_modules\next\dist\server\dev\next-dev-server.js:387:20
+    at async Span.traceAsyncFn (C:\dev\dubeune-net\node_modules\next\dist\trace\trace.js:168:20)
+    at async DevServer.handleRequest (C:\dev\dubeune-net\node_modules\next\dist\server\dev\next-dev-server.js:383:24)
+    at async invokeRender (C:\dev\dubeune-net\node_modules\next\dist\server\lib\router-server.js:363:21)
+    at async handleRequest (C:\dev\dubeune-net\node_modules\next\dist\server\lib\router-server.js:567:24)
+    at async requestHandlerImpl (C:\dev\dubeune-net\node_modules\next\dist\server\lib\router-server.js:636:13)
+    at async Server.requestListener (C:\dev\dubeune-net\node_modules\next\dist\server\lib\start-server.js:210:13)
+ GET /login?error=1 200 in 26ms (next.js: 1.2ms, application-code: 25ms)
+ POST /login 200 in 311ms (next.js: 1.1ms, application-code: 310ms)
+  └─ ƒ <inline action>({}) in 266ms src/app/login/page.tsx
+ GET /admin 200 in 111ms (next.js: 3ms, application-code: 108ms)
+ POST /login?error=1 200 in 404ms (next.js: 1.0ms, application-code: 403ms)
+  └─ ƒ <inline action>({}) in 254ms src/app/login/page.tsx
+ GET /admin/articles 200 in 76ms (next.js: 15ms, application-code: 62ms)
+ GET /admin/media 200 in 41ms (next.js: 8ms, application-code: 33ms)
+ GET /admin/categories 200 in 41ms (next.js: 7ms, application-code: 33ms)
+ GET /admin/homepage 200 in 41ms (next.js: 7ms, application-code: 33ms)
+ POST /admin/homepage 200 in 79ms (next.js: 1.9ms, application-code: 77ms)
+  └─ ƒ addSection() in 27ms src/app/admin/actions.ts
+ GET / 200 in 128ms (next.js: 1.2ms, application-code: 127ms)
+ POST /admin/homepage 200 in 71ms (next.js: 1.0ms, application-code: 70ms)
+  └─ ƒ deleteSection({}) in 27ms src/app/admin/actions.ts
+ GET / 200 in 180ms (next.js: 1.2ms, application-code: 179ms)
+ GET /admin 200 in 34ms (next.js: 1.4ms, application-code: 32ms)
+ GET /admin/articles 200 in 42ms (next.js: 1.3ms, application-code: 41ms)
+ GET /admin/media 200 in 26ms (next.js: 1.3ms, application-code: 25ms)
+ POST /api/upload 200 in 159ms (next.js: 95ms, application-code: 63ms)
+ GET /admin/media 200 in 44ms (next.js: 1.3ms, application-code: 43ms)
+ GET /uploads/44aa060b-8118-4090-a01b-b8baf8fdfe3c.jpg 200 in 571ms (next.js: 562ms, application-code: 9ms)
+ POST /api/upload 200 in 64ms (next.js: 1.1ms, application-code: 63ms)
+ POST /api/upload 200 in 15ms (next.js: 1.0ms, application-code: 14ms)
+ POST /api/upload 200 in 22ms (next.js: 0.8ms, application-code: 21ms)
+ POST /api/upload 200 in 16ms (next.js: 0.8ms, application-code: 15ms)
+ POST /api/upload 200 in 18ms (next.js: 0.8ms, application-code: 17ms)
+ POST /api/upload 200 in 35ms (next.js: 0.8ms, application-code: 34ms)
+ POST /api/upload 200 in 34ms (next.js: 1.1ms, application-code: 33ms)
+ POST /api/upload 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ POST /api/upload 200 in 28ms (next.js: 0.7ms, application-code: 27ms)
+ POST /api/upload 200 in 36ms (next.js: 0.9ms, application-code: 36ms)
+ POST /api/upload 200 in 30ms (next.js: 0.8ms, application-code: 29ms)
+ POST /api/upload 200 in 20ms (next.js: 1.0ms, application-code: 19ms)
+ POST /api/upload 200 in 28ms (next.js: 0.8ms, application-code: 27ms)
+ POST /api/upload 200 in 16ms (next.js: 0.9ms, application-code: 15ms)
+ POST /api/upload 200 in 40ms (next.js: 1.1ms, application-code: 39ms)
+ POST /api/upload 200 in 19ms (next.js: 0.8ms, application-code: 18ms)
+ POST /api/upload 200 in 22ms (next.js: 0.8ms, application-code: 21ms)
+ POST /api/upload 200 in 29ms (next.js: 0.8ms, application-code: 28ms)
+ POST /api/upload 200 in 23ms (next.js: 0.8ms, application-code: 22ms)
+ POST /api/upload 200 in 15ms (next.js: 0.9ms, application-code: 14ms)
+ POST /api/upload 200 in 31ms (next.js: 0.8ms, application-code: 30ms)
+ POST /api/upload 200 in 45ms (next.js: 1.1ms, application-code: 44ms)
+ POST /api/upload 200 in 16ms (next.js: 0.7ms, application-code: 15ms)
+ POST /api/upload 200 in 28ms (next.js: 1.0ms, application-code: 27ms)
+ POST /api/upload 200 in 31ms (next.js: 1.0ms, application-code: 30ms)
+ POST /api/upload 200 in 28ms (next.js: 0.9ms, application-code: 28ms)
+ POST /api/upload 200 in 40ms (next.js: 1.2ms, application-code: 39ms)
+ POST /api/upload 200 in 34ms (next.js: 1.3ms, application-code: 32ms)
+ POST /api/upload 200 in 25ms (next.js: 1.0ms, application-code: 24ms)
+ POST /api/upload 200 in 23ms (next.js: 1.3ms, application-code: 21ms)
+ POST /api/upload 200 in 32ms (next.js: 0.9ms, application-code: 31ms)
+ POST /api/upload 200 in 28ms (next.js: 0.9ms, application-code: 27ms)
+ POST /api/upload 200 in 25ms (next.js: 1.0ms, application-code: 24ms)
+ GET /admin/media 200 in 73ms (next.js: 1.8ms, application-code: 71ms)
+ GET /uploads/f8a95ea3-1d70-4763-affe-02c44a316dda.webp 200 in 45ms (next.js: 13ms, application-code: 32ms)
+ GET /uploads/f09e697d-736d-4aaf-960c-c31585305e2f.jpg 200 in 35ms (next.js: 2ms, application-code: 33ms)
+ GET /uploads/0b1304f6-35ea-4154-ac55-cb8d348fafae.jpg 200 in 32ms (next.js: 1.0ms, application-code: 31ms)
+ GET /uploads/6cd39938-2f49-4532-90ba-236d0f3d8f8d.jpg 200 in 31ms (next.js: 1.1ms, application-code: 30ms)
+ GET /uploads/0e3be3d5-ccd3-4921-ad74-6988bc5bda6c.jpg 200 in 31ms (next.js: 1.1ms, application-code: 30ms)
+ GET /uploads/a810a7c3-fa1c-478c-a3cf-b84dba3e8d1f.jpg 200 in 26ms (next.js: 1.1ms, application-code: 25ms)
+ GET /uploads/6fe359c4-a59d-48d4-934d-c25a8036dfed.jpg 200 in 31ms (next.js: 1.5ms, application-code: 29ms)
+ GET /uploads/a0d25958-7400-4398-94b0-46c93c70f1db.jpg 200 in 19ms (next.js: 1.9ms, application-code: 18ms)
+ GET /uploads/76121384-f707-4784-aeb7-7ec10f297bf0.jpg 200 in 34ms (next.js: 1.5ms, application-code: 32ms)
+ GET /uploads/1843f73e-09df-4483-9356-ba5885637f9e.jpg 200 in 29ms (next.js: 1.6ms, application-code: 28ms)
+ GET /uploads/fd22a002-acdf-4861-b10d-ddb452616b5d.jpg 200 in 19ms (next.js: 1.1ms, application-code: 18ms)
+ GET /uploads/caf50f0d-fcd1-4d30-ad0b-f65a4a037234.png 200 in 49ms (next.js: 1.3ms, application-code: 48ms)
+ GET /uploads/9ac4aeb6-af51-40fd-bff8-f23e8eb32129.jpg 200 in 19ms (next.js: 1.1ms, application-code: 18ms)
+ GET /uploads/371958de-7e45-46fd-a570-9bc913dd2001.png 200 in 33ms (next.js: 1.5ms, application-code: 32ms)
+ GET /uploads/36ef4deb-543d-4a76-8bd1-e9c596660916.jpg 200 in 27ms (next.js: 1.9ms, application-code: 25ms)
+ GET /uploads/fc500168-5c5d-426c-aea6-e08bce97b52e.jpg 200 in 25ms (next.js: 1.8ms, application-code: 23ms)
+ GET /uploads/7cfdb54e-4c49-4cee-b59a-4da2d1bea666.jpg 200 in 21ms (next.js: 1.1ms, application-code: 20ms)
+ GET /uploads/704c75f7-8a73-41af-8ad4-bca752a20450.jpg 200 in 25ms (next.js: 1.5ms, application-code: 23ms)
+ GET /uploads/11368149-547c-4958-9f44-d6dcd7b30aa2.png 200 in 23ms (next.js: 1.5ms, application-code: 22ms)
+ GET /uploads/038d460d-7654-48eb-aa7f-abee812a438e.jpg 200 in 49ms (next.js: 1.6ms, application-code: 48ms)
+ GET /uploads/e4ae3a01-8ba9-4b22-947e-a260e1372536.jpg 200 in 43ms (next.js: 1.8ms, application-code: 42ms)
+ GET /uploads/1d043879-0764-4074-b642-fcb7e7a4396d.jpg 200 in 19ms (next.js: 1.2ms, application-code: 18ms)
+ GET /uploads/162797ba-6da1-4f92-b55b-d97fd5bfbf4c.png 200 in 28ms (next.js: 0.8ms, application-code: 27ms)
+ GET /uploads/a134b229-5f15-4d6e-b414-393e87cebd69.png 200 in 23ms (next.js: 1.2ms, application-code: 22ms)
+ GET /uploads/ca5e1765-02ec-42fd-9941-d4ceb4e340ac.png 200 in 32ms (next.js: 1.1ms, application-code: 31ms)
+ GET /uploads/5340c281-d93a-4e79-835d-9191cafdbc21.png 200 in 17ms (next.js: 1.2ms, application-code: 16ms)
+ GET /uploads/6d3200c1-0c9b-47bf-8c3b-b03cdf57a3e9.png 200 in 27ms (next.js: 1.2ms, application-code: 26ms)
+ GET /uploads/4436bd8a-48bb-4911-a987-27a74f631b02.png 200 in 31ms (next.js: 0.8ms, application-code: 30ms)
+ GET /uploads/ae6819fd-8db2-41b6-9502-53c387331104.jpg 200 in 17ms (next.js: 1.0ms, application-code: 16ms)
+ GET /uploads/167a9633-7b06-45f0-9caf-02ef24ff62da.jpg 200 in 14ms (next.js: 1.1ms, application-code: 13ms)
+ GET /uploads/491ef997-5878-4a34-a204-dc5ab68ebd5e.jpg 200 in 9ms (next.js: 1.3ms, application-code: 8ms)
+ GET /uploads/b5f045c9-c3b6-476a-812d-7259245df41b.webp 200 in 11ms (next.js: 1.2ms, application-code: 10ms)
+ GET /uploads/3ad7ebf0-7536-49d4-8026-67aeb51ba07a.webp 200 in 7ms (next.js: 1.1ms, application-code: 6ms)
+ POST /api/upload 200 in 20ms (next.js: 1.0ms, application-code: 19ms)
+ POST /api/upload 200 in 17ms (next.js: 1.0ms, application-code: 16ms)
+ POST /api/upload 200 in 20ms (next.js: 0.8ms, application-code: 19ms)
+ POST /api/upload 200 in 26ms (next.js: 0.8ms, application-code: 26ms)
+ GET /admin/media 200 in 100ms (next.js: 1.5ms, application-code: 98ms)
+ GET /uploads/86693864-b548-4269-bd97-2c8a006e708b.jpg 200 in 41ms (next.js: 11ms, application-code: 30ms)
+ GET /uploads/929b295e-598e-4061-be0c-333609fa75b0.jpg 200 in 11ms (next.js: 0.9ms, application-code: 10ms)
+ GET /uploads/a740759f-fc70-4f3f-8ec0-bf0658b3cf73.jpg 200 in 18ms (next.js: 1.1ms, application-code: 17ms)
+ GET /uploads/d093cf46-90e0-4ac4-b455-199689a3e915.webp 200 in 11ms (next.js: 0.7ms, application-code: 11ms)
+ POST /api/upload 200 in 15ms (next.js: 0.9ms, application-code: 14ms)
+ POST /api/upload 200 in 17ms (next.js: 1.0ms, application-code: 16ms)
+ POST /api/upload 200 in 21ms (next.js: 1.0ms, application-code: 20ms)
+ GET /admin/media 200 in 72ms (next.js: 1.1ms, application-code: 70ms)
+ GET /uploads/fd464985-733a-4025-a1df-34b5b54c9dc5.jpg 200 in 38ms (next.js: 12ms, application-code: 27ms)
+ GET /uploads/d35c130b-98d1-42eb-802e-4a591b7177cf.png 200 in 12ms (next.js: 1.2ms, application-code: 11ms)
+ GET /uploads/0b4d4f98-0001-43a2-865c-4419bb1eda3d.jpg 200 in 9ms (next.js: 0.9ms, application-code: 8ms)
+ GET /admin 200 in 77ms (next.js: 1.4ms, application-code: 75ms)
+ GET /admin/articles 200 in 46ms (next.js: 1.4ms, application-code: 45ms)
+ GET /admin/articles/cmwvdacwx000t45tgegv1riwc 200 in 527ms (next.js: 487ms, application-code: 40ms)
+ GET /api/media 200 in 35ms (next.js: 21ms, application-code: 14ms)
+ GET /api/media 200 in 20ms (next.js: 1.1ms, application-code: 19ms)
+ GET /admin/articles/cmwvdacwx000t45tgegv1riwc?saved=1 200 in 56ms (next.js: 1.0ms, application-code: 55ms)
+ POST /admin/articles/cmwvdacwx000t45tgegv1riwc 200 in 119ms (next.js: 9ms, application-code: 110ms)
+  └─ ƒ saveArticle(undefined, {}) in 20ms src/app/admin/actions.ts
+ GET / 200 in 180ms (next.js: 1.4ms, application-code: 179ms)
+ GET /article/museum-reopens-with-a-bold-new-wing-and-free-admission-week 200 in 505ms (next.js: 465ms, application-code: 39ms)
+ GET /api/media 200 in 22ms (next.js: 1.1ms, application-code: 21ms)
+ GET /api/media 200 in 28ms (next.js: 1.0ms, application-code: 27ms)
+ GET /admin/articles/cmwvdacwx000t45tgegv1riwc?saved=1 200 in 49ms (next.js: 1.0ms, application-code: 48ms)
+ POST /admin/articles/cmwvdacwx000t45tgegv1riwc?saved=1 200 in 83ms (next.js: 8ms, application-code: 74ms)
+  └─ ƒ saveArticle(undefined, {}) in 12ms src/app/admin/actions.ts
+ GET /article/museum-reopens-with-a-bold-new-wing-and-free-admission-week 200 in 44ms (next.js: 9ms, application-code: 35ms)
+ GET /uploads/44aa060b-8118-4090-a01b-b8baf8fdfe3c.jpg 200 in 16ms (next.js: 9ms, application-code: 6ms)
+ GET / 200 in 246ms (next.js: 0.9ms, application-code: 245ms)
+ GET /admin 200 in 73ms (next.js: 1.8ms, application-code: 71ms)
+ GET / 200 in 175ms (next.js: 0.9ms, application-code: 174ms)
+ GET /article/museum-reopens-with-a-bold-new-wing-and-free-admission-week 200 in 47ms (next.js: 9ms, application-code: 38ms)
+ GET /admin/articles/cmwvdacwx000t45tgegv1riwc 200 in 42ms (next.js: 10ms, application-code: 33ms)
+✓ Compiled in 149ms
+ GET /admin/articles/cmwvdacwx000t45tgegv1riwc 200 in 156ms (next.js: 15ms, application-code: 140ms)
+ GET /article/museum-reopens-with-a-bold-new-wing-and-free-admission-week 200 in 113ms (next.js: 12ms, application-code: 101ms)
+ GET / 200 in 195ms (next.js: 1.7ms, application-code: 194ms)
+ GET /article/museum-reopens-with-a-bold-new-wing-and-free-admission-week 200 in 49ms (next.js: 10ms, application-code: 39ms)
+ GET /category/culture 200 in 433ms (next.js: 391ms, application-code: 42ms)
+ GET /category/culture 200 in 37ms (next.js: 9ms, application-code: 28ms)
+ GET /category/politics 200 in 40ms (next.js: 9ms, application-code: 30ms)
+ GET /category/sports 200 in 36ms (next.js: 9ms, application-code: 26ms)
+ GET /category/tech 200 in 36ms (next.js: 10ms, application-code: 26ms)
+ GET /category/world 200 in 39ms (next.js: 11ms, application-code: 28ms)
+ GET /category/culture 200 in 35ms (next.js: 9ms, application-code: 25ms)
+ GET / 200 in 49ms (next.js: 1.3ms, application-code: 47ms)
+ GET /admin 200 in 32ms (next.js: 1.3ms, application-code: 31ms)
+ GET / 200 in 167ms (next.js: 0.8ms, application-code: 166ms)
+ GET /login 200 in 22ms (next.js: 1.3ms, application-code: 21ms)
+ GET /admin 200 in 103ms (next.js: 1.4ms, application-code: 101ms)
+ GET /admin 200 in 77ms (next.js: 1.6ms, application-code: 75ms)
+ GET /login 200 in 23ms (next.js: 1.2ms, application-code: 22ms)
+ GET /admin 200 in 69ms (next.js: 1.9ms, application-code: 67ms)
+ GET /admin 200 in 69ms (next.js: 13ms, application-code: 56ms)
+ GET /admin/articles 200 in 40ms (next.js: 1.6ms, application-code: 39ms)
+ GET /admin/articles?status=PUBLISHED 200 in 39ms (next.js: 1.2ms, application-code: 38ms)
+ GET /admin/articles?status=DRAFT 200 in 27ms (next.js: 1.1ms, application-code: 26ms)
+ GET /admin/articles?status=SCHEDULED 200 in 28ms (next.js: 1.1ms, application-code: 27ms)
+ GET /admin/articles?status=PUBLISHED 200 in 36ms (next.js: 1.2ms, application-code: 35ms)
+ GET / 200 in 166ms (next.js: 1.3ms, application-code: 165ms)
+ GET /admin/articles?q=city+council 200 in 71ms (next.js: 0.9ms, application-code: 70ms)
+ GET /admin/articles/cmwvdacwo000745tga71y3c1z 200 in 44ms (next.js: 15ms, application-code: 29ms)
+ GET /article/city-council-approves-sweeping-transit-overhaul-after-marathon-session?preview=1 200 in 130ms (next.js: 8ms, application-code: 122ms)
+ GET / 200 in 48ms (next.js: 1.3ms, application-code: 46ms)
+ GET /admin 200 in 76ms (next.js: 1.1ms, application-code: 75ms)
+ GET /admin/homepage 200 in 27ms (next.js: 1.4ms, application-code: 26ms)
+ GET /admin/articles 200 in 38ms (next.js: 1.3ms, application-code: 37ms)
+ GET /admin/articles/cmwvdacwx000r45tg40krc9cn 200 in 38ms (next.js: 9ms, application-code: 29ms)
+ GET /admin/articles 200 in 38ms (next.js: 1.4ms, application-code: 36ms)
+ GET /admin/articles/cmwvdacwx000t45tgegv1riwc 200 in 36ms (next.js: 9ms, application-code: 28ms)
+ GET /admin/articles 200 in 38ms (next.js: 1.2ms, application-code: 37ms)
+ GET /admin/articles 200 in 58ms (next.js: 0.8ms, application-code: 57ms)
+ POST /admin/articles 200 in 88ms (next.js: 0.9ms, application-code: 87ms)
+  └─ ƒ deleteArticle({}) in 10ms src/app/admin/actions.ts
+ GET /admin 200 in 67ms (next.js: 1.3ms, application-code: 66ms)
+ GET /admin/articles 200 in 39ms (next.js: 1.1ms, application-code: 37ms)
+ GET /admin 200 in 31ms (next.js: 1.2ms, application-code: 30ms)
+ GET /admin/categories 200 in 30ms (next.js: 1.8ms, application-code: 28ms)
+ GET / 200 in 166ms (next.js: 1.1ms, application-code: 165ms)
+ GET /category/culture 200 in 33ms (next.js: 8ms, application-code: 25ms)
+ GET /category/politics 200 in 33ms (next.js: 9ms, application-code: 24ms)
+ GET /category/sports 200 in 31ms (next.js: 8ms, application-code: 22ms)
+ GET /category/tech 200 in 39ms (next.js: 9ms, application-code: 29ms)
+ GET /category/world 200 in 32ms (next.js: 9ms, application-code: 24ms)
+ GET /category/culture 200 in 31ms (next.js: 9ms, application-code: 22ms)
+ GET / 200 in 49ms (next.js: 1.1ms, application-code: 48ms)
+ GET /admin/categories 200 in 503ms (next.js: 1.6ms, application-code: 501ms)
+ GET / 200 in 648ms (next.js: 1.9ms, application-code: 646ms)
+ GET / 200 in 387ms (next.js: 4ms, application-code: 383ms)
+ GET / 200 in 239ms (next.js: 0.9ms, application-code: 238ms)
+ GET /category/culture 200 in 36ms (next.js: 10ms, application-code: 26ms)
+ GET /category/sports 200 in 32ms (next.js: 8ms, application-code: 24ms)
+ GET /category/tech 200 in 34ms (next.js: 9ms, application-code: 26ms)
+ GET /category/world 200 in 33ms (next.js: 8ms, application-code: 25ms)
+ GET /category/politics 200 in 40ms (next.js: 11ms, application-code: 29ms)
+ GET /category/politics 200 in 243ms (next.js: 13ms, application-code: 230ms)
+ GET / 200 in 345ms (next.js: 1.8ms, application-code: 343ms)
+ GET /admin/categories 200 in 103ms (next.js: 0.9ms, application-code: 102ms)
+ GET / 200 in 248ms (next.js: 1.3ms, application-code: 247ms)
+✓ Compiled in 71ms
+ GET / 200 in 274ms (next.js: 1.0ms, application-code: 273ms)
+ GET / 200 in 199ms (next.js: 1.5ms, application-code: 197ms)
+ GET / 200 in 174ms (next.js: 0.9ms, application-code: 173ms)
+ GET /category/culture 200 in 32ms (next.js: 9ms, application-code: 23ms)
+ GET /category/politics 200 in 33ms (next.js: 9ms, application-code: 24ms)
+ GET /category/sports 200 in 34ms (next.js: 8ms, application-code: 26ms)
+ GET /category/tech 200 in 31ms (next.js: 9ms, application-code: 22ms)
+ GET /category/world 200 in 31ms (next.js: 8ms, application-code: 23ms)
+ GET / 200 in 46ms (next.js: 1.3ms, application-code: 45ms)
+ GET /login 200 in 26ms (next.js: 1.3ms, application-code: 25ms)
+ GET /admin 200 in 112ms (next.js: 1.3ms, application-code: 111ms)
+ GET /admin 200 in 95ms (next.js: 1.6ms, application-code: 93ms)
+✓ Compiled in 44ms
+✓ Compiled in 263ms
+ GET /admin 200 in 85ms (next.js: 2ms, application-code: 83ms)
+ GET /admin 200 in 35ms (next.js: 1.1ms, application-code: 34ms)
+ GET /admin/articles 200 in 40ms (next.js: 1.2ms, application-code: 38ms)
+ GET /admin/media 200 in 47ms (next.js: 1.8ms, application-code: 45ms)
+ GET /admin/categories 200 in 33ms (next.js: 4ms, application-code: 28ms)
+✓ Compiled in 215ms
+ GET /admin/categories 200 in 71ms (next.js: 2ms, application-code: 69ms)
+ GET /admin/categories 200 in 44ms (next.js: 1.2ms, application-code: 43ms)
+ GET /admin/homepage 200 in 30ms (next.js: 1.3ms, application-code: 28ms)
+ GET /admin/users 200 in 39ms (next.js: 8ms, application-code: 32ms)
+ GET / 404 in 178ms (next.js: 152ms, application-code: 26ms)
+ GET / 404 in 35ms (next.js: 5ms, application-code: 30ms)
+ GET / 404 in 81ms (next.js: 49ms, application-code: 33ms)
+ GET /admin 200 in 29ms (next.js: 1.2ms, application-code: 28ms)
+ GET /admin 200 in 73ms (next.js: 1.7ms, application-code: 71ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at DubFrame (src\components\dub\DubFrame.tsx:7:63)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '123602515'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at HomePage (src\app\(dub)\page.tsx:17:74)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '3235961898'
+}
+ GET / 500 in 80ms (next.js: 18ms, application-code: 62ms)
+[browser] Uncaught TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at DubFrame (src\components\dub\DubFrame.tsx:7:63)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude,
+ GET /admin/homepage 200 in 30ms (next.js: 1.2ms, application-code: 29ms)
+ GET /admin 200 in 32ms (next.js: 1.3ms, application-code: 30ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at DubFrame (src\components\dub\DubFrame.tsx:7:63)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '123602515'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at HomePage (src\app\(dub)\page.tsx:17:74)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '3235961898'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at DubFrame (src\components\dub\DubFrame.tsx:7:63)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '123602515'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at HomePage (src\app\(dub)\page.tsx:17:74)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '3235961898'
+}
+✓ Compiled in 186ms
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at DubFrame (src\components\dub\DubFrame.tsx:7:63)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '123602515'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (src\lib\resources.ts:11:28)
+    at HomePage (src\app\(dub)\page.tsx:17:74)
+   9 |
+  10 | export function visibleSources() {
+> 11 |   return db.resourceSource.findMany({
+     |                            ^
+  12 |     where: { visible: true },
+  13 |     orderBy: { position: "asc" },
+  14 |     include: sourceInclude, {
+  digest: '3235961898'
+}
+ GET / 200 in 180ms (next.js: 3ms, application-code: 177ms)
+ GET / 200 in 46ms (next.js: 4ms, application-code: 42ms)
+ GET / 500 in 182ms (next.js: 1.8ms, application-code: 181ms)
+ GET /admin 200 in 286ms (next.js: 1.8ms, application-code: 284ms)
+ GET /admin 200 in 191ms (next.js: 5ms, application-code: 185ms)
+ GET /admin 200 in 98ms (next.js: 3ms, application-code: 96ms)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 403ms
+✓ Running next.config.ts took 50ms
+- Experiments (use with caution):
+  · serverActions
+
+[browser] Uncaught TypeError: Cannot read properties of undefined (reading 'findMany')
+    at visibleSources (about://React/Server/C:%5Cdev%5Cdubeune-net%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5Csrc_0r8vre0mheh86._.js?0:268:146)
+    at DubFrame (about://React/Server/C:%5Cdev%5Cdubeune-net%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5Csrc_0r8vre0mheh86._.js?1:143:151)
+ GET / 200 in 734ms (next.js: 253ms, application-code: 481ms)
+ GET /admin 200 in 282ms (next.js: 19ms, application-code: 263ms)
+✓ Compiled in 62ms
+✓ Compiled in 211ms
+✓ Compiled in 139ms
+ GET /admin 200 in 11ms (next.js: 1.9ms, application-code: 9ms)
+ GET /admin 200 in 42ms (next.js: 2ms, application-code: 40ms)
+ GET /admin 200 in 9ms (next.js: 1.7ms, application-code: 7ms)
+ GET /admin 200 in 38ms (next.js: 1.3ms, application-code: 37ms)
+ GET /admin/articles 200 in 86ms (next.js: 13ms, application-code: 72ms)
+ GET /admin/media 200 in 60ms (next.js: 7ms, application-code: 54ms)
+ GET /admin/categories 200 in 43ms (next.js: 6ms, application-code: 36ms)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 349ms
+✓ Running next.config.ts took 35ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET / 200 in 656ms (next.js: 236ms, application-code: 421ms)
+ GET /admin/categories 200 in 250ms (next.js: 24ms, application-code: 225ms)
+ GET / 200 in 100ms (next.js: 1.7ms, application-code: 99ms)
+ GET /admin 200 in 103ms (next.js: 7ms, application-code: 96ms)
+✓ Compiled in 49ms
+✓ Compiled in 453ms
+ GET / 200 in 276ms (next.js: 21ms, application-code: 255ms)
+ GET /admin/categories 200 in 306ms (next.js: 4ms, application-code: 302ms)
+ GET / 200 in 230ms (next.js: 3ms, application-code: 227ms)
+ GET / 200 in 167ms (next.js: 12ms, application-code: 155ms)
+ GET /admin/categories 200 in 214ms (next.js: 6ms, application-code: 208ms)
+ GET / 200 in 92ms (next.js: 3ms, application-code: 89ms)
+ GET /notes?from=cmwwemhxm00034504kbkvm4ib 200 in 40ms (next.js: 8ms, application-code: 32ms)
+ POST /notes?from=cmwwemhxm00034504kbkvm4ib 200 in 28ms (next.js: 1.1ms, application-code: 27ms)
+  └─ ƒ clipFromLink("cmwwemhxm00034504kbkvm4ib") in 15ms src/app/(dub)/notes/actions.ts
+ POST /notes 200 in 18ms (next.js: 0.8ms, application-code: 18ms)
+  └─ ƒ clipFromLink("cmwwemhxm00034504kbkvm4ib") in 10ms src/app/(dub)/notes/actions.ts
+✓ Compiled in 63ms
+✓ Compiled in 84ms
+✓ Compiled in 112ms
+ GET / 200 in 204ms (next.js: 3ms, application-code: 201ms)
+ GET /admin/categories 200 in 151ms (next.js: 12ms, application-code: 139ms)
+ GET / 200 in 104ms (next.js: 4ms, application-code: 100ms)
+✓ Compiled in 63ms
+ GET / 200 in 155ms (next.js: 4ms, application-code: 151ms)
+ GET /admin/categories 200 in 154ms (next.js: 30ms, application-code: 124ms)
+ GET / 200 in 85ms (next.js: 4ms, application-code: 81ms)
+✓ Compiled in 36ms
+✓ Compiled in 65ms
+ GET /admin/categories 200 in 224ms (next.js: 2.0ms, application-code: 222ms)
+ GET / 200 in 193ms (next.js: 5ms, application-code: 187ms)
+ GET / 200 in 102ms (next.js: 5ms, application-code: 97ms)
+✓ Compiled in 54ms
+ GET /admin/categories 200 in 191ms (next.js: 2ms, application-code: 189ms)
+ GET / 200 in 160ms (next.js: 4ms, application-code: 157ms)
+ GET / 200 in 109ms (next.js: 4ms, application-code: 106ms)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 327ms
+✓ Running next.config.ts took 34ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET /admin/categories 200 in 657ms (next.js: 236ms, application-code: 421ms)
+ GET / 200 in 272ms (next.js: 13ms, application-code: 258ms)
+ GET / 200 in 134ms (next.js: 1.3ms, application-code: 133ms)
+✓ Compiled in 119ms
+✓ Compiled in 164ms
+✓ Compiled in 129ms
+✓ Compiled in 108ms
+✓ Compiled in 1358ms
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 382ms
+✓ Running next.config.ts took 33ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3100
+- PID:          2064
+- Dir:          C:\dev\dubeune-net
+- Log:          .next\dev\logs\next-development.log
+
+You can access the existing server at http://localhost:3100,
+or run taskkill /PID 2064 /F to stop it and start a new one.
+[?25h
+
+> dubeune-net@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 370ms
+✓ Running next.config.ts took 35ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET / 200 in 647ms (next.js: 247ms, application-code: 400ms)
+ GET / 200 in 139ms (next.js: 1.4ms, application-code: 138ms)
+ GET / 200 in 122ms (next.js: 1.6ms, application-code: 120ms)
+ GET / 200 in 100ms (next.js: 1.3ms, application-code: 98ms)
+ GET /notes 307 in 69ms (next.js: 7ms, application-code: 61ms)
+ GET /login 200 in 65ms (next.js: 17ms, application-code: 48ms)
+ GET / 200 in 97ms (next.js: 1.2ms, application-code: 96ms)
+ GET / 200 in 89ms (next.js: 1.2ms, application-code: 88ms)
+ GET / 200 in 80ms (next.js: 1.2ms, application-code: 79ms)
+ GET / 200 in 85ms (next.js: 1.3ms, application-code: 84ms)
+[?25h
+
+> dubeune-net@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.0.83:3000
+- Environments: .env
+✓ Ready in 379ms
+✓ Running next.config.ts took 36ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET /globals.css 404 in 692ms (next.js: 581ms, application-code: 111ms)
+ GET / 200 in 398ms (next.js: 60ms, application-code: 338ms)
+ GET / 200 in 128ms (next.js: 3ms, application-code: 125ms)
+ GET /notes/studio 200 in 57ms (next.js: 10ms, application-code: 47ms)
+ GET /notes 200 in 36ms (next.js: 7ms, application-code: 29ms)
+ GET / 200 in 39ms (next.js: 1.9ms, application-code: 38ms)
+ GET / 200 in 8ms (next.js: 1.9ms, application-code: 6ms)
+ GET / 200 in 37ms (next.js: 1.2ms, application-code: 36ms)
+✓ Compiled in 27ms
+ GET / 200 in 46ms (next.js: 1.5ms, application-code: 44ms)
+✓ Compiled in 39ms
+ GET / 200 in 47ms (next.js: 1.7ms, application-code: 45ms)
+✓ Compiled in 33ms
+ GET / 200 in 49ms (next.js: 3ms, application-code: 46ms)
+✓ Compiled in 33ms
+ GET / 200 in 44ms (next.js: 1.8ms, application-code: 42ms)
+✓ Compiled in 51ms
+ GET /notes 200 in 72ms (next.js: 1.7ms, application-code: 71ms)
+ GET /notes 200 in 30ms (next.js: 1.7ms, application-code: 28ms)
+ GET /admin 200 in 162ms (next.js: 15ms, application-code: 147ms)
+ GET /notes 200 in 44ms (next.js: 1.6ms, application-code: 42ms)
+ GET /admin 200 in 57ms (next.js: 1.3ms, application-code: 55ms)
+ GET /notes/studio 200 in 56ms (next.js: 1.9ms, application-code: 54ms)
+ GET /admin 200 in 51ms (next.js: 1.5ms, application-code: 49ms)
+ GET /admin/articles 200 in 84ms (next.js: 16ms, application-code: 68ms)
+ GET /admin/media 200 in 61ms (next.js: 7ms, application-code: 54ms)
+ GET /admin/categories 200 in 40ms (next.js: 7ms, application-code: 34ms)
+ GET /admin/homepage 200 in 43ms (next.js: 8ms, application-code: 36ms)
+ POST /admin/homepage 200 in 70ms (next.js: 1.1ms, application-code: 69ms)
+  └─ ƒ addSection() in 20ms src/app/admin/actions.ts
+ GET / 200 in 61ms (next.js: 2ms, application-code: 58ms)
+ GET /admin 200 in 60ms (next.js: 1.5ms, application-code: 58ms)
+ GET /notes 200 in 39ms (next.js: 1.6ms, application-code: 37ms)
+ GET / 200 in 31ms (next.js: 1.2ms, application-code: 30ms)
+ GET /notes/studio 200 in 30ms (next.js: 1.6ms, application-code: 29ms)
+ GET /notes 200 in 33ms (next.js: 1.5ms, application-code: 32ms)
+ GET /notes/studio 200 in 29ms (next.js: 1.4ms, application-code: 28ms)
+ POST /notes/studio 200 in 73ms (next.js: 1.0ms, application-code: 72ms)
+  └─ ƒ saveManuscriptAsArticle({"html":"<p>The website continues to make steady, meaningful progress as its core features and overall structure come together. Each phase of development is bringing the platform closer to launch, establishing a solid digital foundation that reflects both technical growth and thoughtful execution.</p><p><br></p><p>Alongside building out the site, my primary objective is to pursue both the Google AI Professional Certificate and Salesforce Trailhead certifications simultaneously. Taking on both tracks concurrently allows me to deepen my technical fluency across complementary disciplines while maintaining momentum on active projects.</p><p><br></p><p>As artificial intelligence becomes increasingly ubiquitous across modern workplaces, staying well-informed and operating within established best practices is essential. Understanding how to evaluate, integrate, and govern emerging AI tools responsibly ensures that technology decisions remain strategic, ethical, and practical.</p><p><br></p><p>At the same time, current openings on the Obama Presidential Center job boards consistently highlight Salesforce as a key qualification. Recognizing this direct market demand reinforces the value of pairing foundational AI literacy with hands-on CRM expertise to remain competitive for mission-driven operational and engagement roles.</p><p><br></p><p>Ultimately, these combined efforts are designed to build lasting professional momentum. By finishing the current year with focused skill development and active project delivery, I am positioning myself to enter 2027 on significantly stronger footing than how I am concluding 2026.</p>","noteIds":[],"title":"Getting up and running"}) in 62ms src/app/(dub)/notes/actions.ts
+ GET /admin/articles/cmwwftikh000245o0wlnvmoqu 200 in 1433ms (next.js: 1345ms, application-code: 88ms)
+ GET /api/media 200 in 139ms (next.js: 96ms, application-code: 42ms)
+ GET /admin/articles/cmwwftikh000245o0wlnvmoqu?saved=1 200 in 64ms (next.js: 1.1ms, application-code: 63ms)
+ POST /admin/articles/cmwwftikh000245o0wlnvmoqu 200 in 143ms (next.js: 11ms, application-code: 133ms)
+  └─ ƒ saveArticle(undefined, {}) in 41ms src/app/admin/actions.ts
+ GET /article/getting-up-and-running?preview=1 200 in 618ms (next.js: 455ms, application-code: 163ms)
+ GET / 200 in 49ms (next.js: 1.4ms, application-code: 48ms)
+ GET / 200 in 34ms (next.js: 4ms, application-code: 30ms)
+ GET / 200 in 34ms (next.js: 1.4ms, application-code: 33ms)
+ GET /notes/studio 200 in 33ms (next.js: 1.4ms, application-code: 32ms)
+ GET /notes 200 in 29ms (next.js: 1.4ms, application-code: 27ms)
+ GET / 200 in 33ms (next.js: 1.4ms, application-code: 32ms)
+ GET /article/getting-up-and-running?preview=1 200 in 137ms (next.js: 12ms, application-code: 125ms)
+ GET / 200 in 58ms (next.js: 1.5ms, application-code: 56ms)
+ GET /notes/studio 200 in 33ms (next.js: 1.8ms, application-code: 31ms)
+ POST /notes/studio 200 in 74ms (next.js: 1.2ms, application-code: 72ms)
+  └─ ƒ saveManuscriptAsArticle({"html":"<p>The website continues to make steady, meaningful progress as its core features and overall structure come together. Each phase of development is bringing the platform closer to launch, establishing a solid digital foundation that reflects both technical growth and thoughtful execution.</p><p>Alongside building out the site, my primary objective is to pursue both the Google AI Professional Certificate and Salesforce Trailhead certifications simultaneously. Taking on both tracks concurrently allows me to deepen my technical fluency across complementary disciplines while maintaining momentum on active projects.</p><p>As artificial intelligence becomes increasingly ubiquitous across modern workplaces, staying well-informed and operating within established best practices is essential. Understanding how to evaluate, integrate, and govern emerging AI tools responsibly ensures that technology decisions remain strategic, ethical, and practical.</p><p>At the same time, current openings on the Obama Presidential Center job boards consistently highlight Salesforce as a key qualification. Recognizing this direct market demand reinforces the value of pairing foundational AI literacy with hands-on CRM expertise to remain competitive for mission-driven operational and engagement roles.</p><p>Ultimately, these combined efforts are designed to build lasting professional momentum. By finishing the current year with focused skill development and active project delivery, I am positioning myself to enter 2027 on significantly stronger footing than how I am concluding 2026.</p>","noteIds":[],"title":"Getting up and running"}) in 66ms src/app/(dub)/notes/actions.ts
+ GET /admin/articles/cmwwg0a1k000745o0qdxbps4j 200 in 92ms (next.js: 10ms, application-code: 83ms)
+ GET /admin 200 in 115ms (next.js: 1.5ms, application-code: 113ms)
+ GET /notes 200 in 42ms (next.js: 3ms, application-code: 39ms)
+ GET /notes 200 in 28ms (next.js: 1.4ms, application-code: 27ms)
+ GET / 200 in 34ms (next.js: 1.3ms, application-code: 32ms)
+ GET /admin 200 in 58ms (next.js: 1.3ms, application-code: 57ms)
+ GET /admin/articles 200 in 39ms (next.js: 1.4ms, application-code: 38ms)
+ GET /admin/media 200 in 51ms (next.js: 1.4ms, application-code: 49ms)
+ GET /admin/categories 200 in 33ms (next.js: 1.6ms, application-code: 32ms)
+ GET /admin/homepage 200 in 36ms (next.js: 1.7ms, application-code: 35ms)
+ GET / 200 in 42ms (next.js: 1.2ms, application-code: 41ms)
+ GET /admin 200 in 122ms (next.js: 1.7ms, application-code: 120ms)
+ GET / 200 in 47ms (next.js: 1.2ms, application-code: 45ms)
+✓ Compiled in 36ms
+ GET / 200 in 55ms (next.js: 2ms, application-code: 53ms)
+✓ Compiled in 46ms
+ GET / 200 in 45ms (next.js: 1.7ms, application-code: 44ms)
+ GET / 200 in 149ms (next.js: 0.8ms, application-code: 148ms)
+✓ Compiled in 59ms
+ GET / 200 in 46ms (next.js: 1.5ms, application-code: 45ms)
+✓ Compiled in 43ms
+ GET /notes 200 in 72ms (next.js: 1.7ms, application-code: 71ms)
+ GET /notes/studio 200 in 30ms (next.js: 1.3ms, application-code: 28ms)
+ GET /notes 200 in 31ms (next.js: 1.4ms, application-code: 30ms)
+ POST /notes 200 in 31ms (next.js: 1.0ms, application-code: 30ms)
+  └─ ƒ saveNote({"body":"Signing up at `[developer.salesforce.com/signup](https://developer.salesforce.com/signup)` gives you a free **Salesforce Developer Edition (DE) org**. For a long-term learner, **a Developer Edition org is the better home for persistent projects and custom builds**, while **Trailhead Playgrounds are best for structured, step-by-step guided challenges**. Using both together—keeping a clean Developer Edition org for your own projects and using Trailhead Playgrounds for guided exercises—gives you the best setup.\n\n---\n\n### Conditions & What You Get with Developer Edition\n\n* **Cost & Access:** Free to sign up for and use for development, testing, and learning. You need a valid email address and a unique username formatted like an email address (one that isn't already in use on another Salesforce org).\n* **Expiration / Activity Rule:** It does not have a fixed trial countdown like a 30-day evaluation org, **provided you actively use it** (Salesforce documentation notes logging in regularly—such as at least once every 6 months—so inactive orgs aren't reclaimed).\n* **Platform Capabilities:** Gives you a full Salesforce environment—including clicks-and-code customization, Apex/LWC/Flow, APIs, and access to modern platform features like Data Cloud and Agentforce—subject to developer edition storage, user license, and API limits rather than enterprise production scale.\n* **Not a Production Replacement:** Designed for learning, prototyping, and building apps—not running live enterprise production workloads or replacing real sandboxes spawned from a production org.\n\n---\n\n### Developer Edition vs. Trailhead Playground\n\nBoth are built on Salesforce's Developer Edition foundation, but they serve different roles in your workflow:\n\n| Feature / Aspect | Salesforce Developer Edition Org | Trailhead Playground (TP) |\n| --- | --- | --- |\n| **Primary Purpose** | Personal long-term build space, custom apps, API/integration experiments, and portfolio work. | Guided hands-on challenges inside Trailhead modules. |\n| **Preloaded Trailhead Setup** | Clean slate (standard org setup without Trailhead challenge packages). | Includes Trailhead sample data and a checking package used to verify module steps. |\n| **Longevity & Workflow** | Meant to stick around as your persistent sandbox/notebook org while kept active. | Easy to spin up or reset/discard as you move through different learning modules. |\n| **Trailhead Compatibility** | Can be connected to your Trailhead account when needed, though some badges expect a fresh playground or special org. | Built directly into Trailhead and easy to launch or swap from hands-on challenges. |\n\n---\n\n### Which Fits Long-Term for a Learner?\n\n* **For long-term building and retention:** **Developer Edition** wins. Because it isn't tied to a single disposable training exercise, it works well as a dedicated environment where you model real workflows, test integrations, or build something you can point to later without Trailhead sample clutter getting in the way.\n* **For structured skill building:** **Trailhead Playgrounds** are ideal when following guided modules step by step. If a challenge breaks or requires specific test records, spinning up a fresh playground avoids polluting your long-term build org.\n* **Practical habit:** Sign up for your Developer Edition org so you have a permanent home base, link it to your Trailhead profile if you like, and use Trailhead Playgrounds whenever a module calls for hands-on verification.","color":"green","items":[],"...":"6 items not stringified"}) in 22ms src/app/(dub)/notes/actions.ts
+ GET /notes/studio 200 in 30ms (next.js: 1.3ms, application-code: 29ms)
+ POST /notes/studio 200 in 25ms (next.js: 1.0ms, application-code: 24ms)
+  └─ ƒ saveManuscriptAsArticle({"html":"<p>The website continues to make steady, meaningful progress as its core features and overall structure come together. Each phase of development is bringing the platform closer to launch, establishing a solid digital foundation that reflects both technical growth and thoughtful execution.</p><p>Alongside building out the site, my primary objective is to pursue both the Google AI Professional Certificate and Salesforce Trailhead certifications simultaneously. Taking on both tracks concurrently allows me to deepen my technical fluency across complementary disciplines while maintaining momentum on active projects.</p><p>As artificial intelligence becomes increasingly ubiquitous across modern workplaces, staying well-informed and operating within established best practices is essential. Understanding how to evaluate, integrate, and govern emerging AI tools responsibly ensures that technology decisions remain strategic, ethical, and practical.</p><p>At the same time, current openings on the Obama Presidential Center job boards consistently highlight Salesforce as a key qualification. Recognizing this direct market demand reinforces the value of pairing foundational AI literacy with hands-on CRM expertise to remain competitive for mission-driven operational and engagement roles.</p><p>Ultimately, these combined efforts are designed to build lasting professional momentum. By finishing the current year with focused skill development and active project delivery, I am positioning myself to enter 2027 on significantly stronger footing than how I am concluding 2026.</p><h3>How to combine tools for long term learning.</h3><p>Signing up at `[developer.salesforce.com/signup](https://developer.salesforce.com/signup)` gives you a free **Salesforce Developer Edition (DE) org**. For a long-term learner, **a Developer Edition org is the better home for persistent projects and custom builds**, while **Trailhead Playgrounds are best for structured, step-by-step guided challenges**. Using both together—keeping a clean Developer Edition org for your own projects and using Trailhead Playgrounds for guided exercises—gives you the best setup.</p><p>---</p><p>### Conditions &amp; What You Get with Developer Edition</p><p>* **Cost &amp; Access:** Free to sign up for and use for development, testing, and learning. You need a valid email address and a unique username formatted like an email address (one that isn't already in use on another Salesforce org).<br>* **Expiration / Activity Rule:** It does not have a fixed trial countdown like a 30-day evaluation org, **provided you actively use it** (Salesforce documentation notes logging in regularly—such as at least once every 6 months—so inactive orgs aren't reclaimed).<br>* **Platform Capabilities:** Gives you a full Salesforce environment—including clicks-and-code customization, Apex/LWC/Flow, APIs, and access to modern platform features like Data Cloud and Agentforce—subject to developer edition storage, user license, and API limits rather than enterprise production scale.<br>* **Not a Production Replacement:** Designed for learning, prototyping, and building apps—not running live enterprise production workloads or replacing real sandboxes spawned from a production org.</p><p>---</p><p> Developer Edition vs. Trailhead Playground</p><p>Both are built on Salesforce's Developer Edition foundation, but they serve different roles in your workflow:</p><p>| Feature / Aspect | Salesforce Developer Edition Org | Trailhead Playground (TP) |<br>| --- | --- | --- |<br>| **Primary Purpose** | Personal long-term build space, custom apps, API/integration experiments, and portfolio work. | Guided hands-on challenges inside Trailhead modules. |<br>| **Preloaded Trailhead Setup** | Clean slate (standard org setup without Trailhead challenge packages). | Includes Trailhead sample data and a checking package used to verify module steps. |<br>| **Longevity &amp; Workflow** | Meant to stick around as your persistent sandbox/notebook org while kept active. | Easy to spin up or reset/discard as you move through different learning modules. |<br>| **Trailhead Compatibility** | Can be connected to your Trailhead account when needed, though some badges expect a fresh playground or special org. | Built directly into Trailhead and easy to launch or swap from hands-on challenges. |</p><p>---</p><p>### Which Fits Long-Term for a Learner?</p><p>* **For long-term building and retention:** **Developer Edition** wins. Because it isn't tied to a single disposable training exercise, it works well as a dedicated environment where you model real workflows, test integrations, or build something you can point to later without Trailhead sample clutter getting in the way.<br>* **For structured skill building:** **Trailhead Playgrounds** are ideal when following guided modules step by step. If a challenge breaks or requires specific test records, spinning up a fresh playground avoids polluting your long-term build org.<br>* **Practical habit:** Sign up for your Developer Edition org so you have a permanent home base, link it to your Trailhead profile if you like, and use Trailhead Playgrounds whenever a module calls for hands-on verification.</p><p>[1]</p><h2>References</h2><ol><li>Research note, “How to combine tools for long term learning.”.</li></ol>","noteIds":["cmwwgk5md000945o0s41psotk"],"title":"Getting up and running"}) in 17ms src/app/(dub)/notes/actions.ts
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 91ms (next.js: 9ms, application-code: 81ms)
+ GET /api/media 200 in 26ms (next.js: 1.3ms, application-code: 25ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67?saved=1 200 in 54ms (next.js: 0.9ms, application-code: 53ms)
+ POST /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 109ms (next.js: 11ms, application-code: 98ms)
+  └─ ƒ saveArticle(undefined, {}) in 21ms src/app/admin/actions.ts
+ GET / 200 in 54ms (next.js: 1.6ms, application-code: 53ms)
+ GET / 200 in 143ms (next.js: 0.9ms, application-code: 142ms)
+ GET / 200 in 36ms (next.js: 1.3ms, application-code: 35ms)
+ GET / 200 in 62ms (next.js: 1.4ms, application-code: 61ms)
+ GET /notes 200 in 32ms (next.js: 1.2ms, application-code: 30ms)
+ GET /notes/studio 200 in 34ms (next.js: 1.2ms, application-code: 33ms)
+ GET /notes/studio 200 in 132ms (next.js: 1.0ms, application-code: 131ms)
+ POST /notes/studio 200 in 31ms (next.js: 1.1ms, application-code: 30ms)
+  └─ ƒ saveManuscriptAsArticle({"html":"<p>The website continues to make steady, meaningful progress as its core features and overall structure come together. Each phase of development is bringing the platform closer to launch, establishing a solid digital foundation that reflects both technical growth and thoughtful execution.</p><p>Alongside building out the site, my primary objective is to pursue both the Google AI Professional Certificate and Salesforce Trailhead certifications simultaneously. Taking on both tracks concurrently allows me to deepen my technical fluency across complementary disciplines while maintaining momentum on active projects.</p><p>As artificial intelligence becomes increasingly ubiquitous across modern workplaces, staying well-informed and operating within established best practices is essential. Understanding how to evaluate, integrate, and govern emerging AI tools responsibly ensures that technology decisions remain strategic, ethical, and practical.</p><p>At the same time, current openings on the Obama Presidential Center job boards consistently highlight Salesforce as a key qualification. Recognizing this direct market demand reinforces the value of pairing foundational AI literacy with hands-on CRM expertise to remain competitive for mission-driven operational and engagement roles.</p><p>Ultimately, these combined efforts are designed to build lasting professional momentum. By finishing the current year with focused skill development and active project delivery, I am positioning myself to enter 2027 on significantly stronger footing than how I am concluding 2026.</p><h3>How to combine tools for long term learning.</h3><p>Signing up at `[developer.salesforce.com/signup](https://developer.salesforce.com/signup)` gives you a free **Salesforce Developer Edition (DE) org**. For a long-term learner, **a Developer Edition org is the better home for persistent projects and custom builds**, while **Trailhead Playgrounds are best for structured, step-by-step guided challenges**. Using both together—keeping a clean Developer Edition org for your own projects and using Trailhead Playgrounds for guided exercises—gives you the best setup.</p><p>---</p><p>### Conditions &amp; What You Get with Developer Edition</p><p>* **Cost &amp; Access:** Free to sign up for and use for development, testing, and learning. You need a valid email address and a unique username formatted like an email address (one that isn't already in use on another Salesforce org).<br>* **Expiration / Activity Rule:** It does not have a fixed trial countdown like a 30-day evaluation org, **provided you actively use it** (Salesforce documentation notes logging in regularly—such as at least once every 6 months—so inactive orgs aren't reclaimed).<br>* **Platform Capabilities:** Gives you a full Salesforce environment—including clicks-and-code customization, Apex/LWC/Flow, APIs, and access to modern platform features like Data Cloud and Agentforce—subject to developer edition storage, user license, and API limits rather than enterprise production scale.<br>* **Not a Production Replacement:** Designed for learning, prototyping, and building apps—not running live enterprise production workloads or replacing real sandboxes spawned from a production org.</p><p>---</p><p>Developer Edition vs. Trailhead Playground</p><p>Both are built on Salesforce's Developer Edition foundation, but they serve different roles in your workflow:</p><p>| Feature / Aspect | Salesforce Developer Edition Org | Trailhead Playground (TP) |<br>| --- | --- | --- |<br>| **Primary Purpose** | Personal long-term build space, custom apps, API/integration experiments, and portfolio work. | Guided hands-on challenges inside Trailhead modules. |<br>| **Preloaded Trailhead Setup** | Clean slate (standard org setup without Trailhead challenge packages). | Includes Trailhead sample data and a checking package used to verify module steps. |<br>| **Longevity &amp; Workflow** | Meant to stick around as your persistent sandbox/notebook org while kept active. | Easy to spin up or reset/discard as you move through different learning modules. |<br>| **Trailhead Compatibility** | Can be connected to your Trailhead account when needed, though some badges expect a fresh playground or special org. | Built directly into Trailhead and easy to launch or swap from hands-on challenges. |</p><p>---</p><p>### Which Fits Long-Term for a Learner?</p><p>* **For long-term building and retention:** **Developer Edition** wins. Because it isn't tied to a single disposable training exercise, it works well as a dedicated environment where you model real workflows, test integrations, or build something you can point to later without Trailhead sample clutter getting in the way.<br>* **For structured skill building:** **Trailhead Playgrounds** are ideal when following guided modules step by step. If a challenge breaks or requires specific test records, spinning up a fresh playground avoids polluting your long-term build org.<br>* **Practical habit:** Sign up for your Developer Edition org so you have a permanent home base, link it to your Trailhead profile if you like, and use Trailhead Playgrounds whenever a module calls for hands-on verification.</p><p>[1]</p><h2>References</h2><ol><li>Research note, “How to combine tools for long term learning.”.</li></ol>","noteIds":["cmwwgk5md000945o0s41psotk"],"title":"Getting up and running"}) in 23ms src/app/(dub)/notes/actions.ts
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 204ms (next.js: 9ms, application-code: 195ms)
+ GET /notes 200 in 31ms (next.js: 1.4ms, application-code: 29ms)
+ GET / 200 in 39ms (next.js: 1.3ms, application-code: 37ms)
+ GET /admin 200 in 112ms (next.js: 1.5ms, application-code: 110ms)
+ GET /admin/articles 200 in 47ms (next.js: 1.4ms, application-code: 46ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 45ms (next.js: 10ms, application-code: 35ms)
+ GET /article/getting-up-and-running-4?preview=1 200 in 196ms (next.js: 9ms, application-code: 187ms)
+ GET /admin 200 in 45ms (next.js: 3ms, application-code: 42ms)
+ GET /admin/articles 200 in 48ms (next.js: 1.4ms, application-code: 46ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 42ms (next.js: 10ms, application-code: 32ms)
+ GET /article/getting-up-and-running-3?preview=1 200 in 123ms (next.js: 10ms, application-code: 113ms)
+ GET /category/culture 200 in 413ms (next.js: 378ms, application-code: 35ms)
+ GET /category/politics 200 in 37ms (next.js: 10ms, application-code: 27ms)
+ GET /category/sports 200 in 38ms (next.js: 10ms, application-code: 28ms)
+ GET /category/tech 200 in 36ms (next.js: 9ms, application-code: 27ms)
+ GET /category/world 200 in 38ms (next.js: 10ms, application-code: 29ms)
+ GET /category/tech 200 in 38ms (next.js: 9ms, application-code: 29ms)
+ GET /article/getting-up-and-running 200 in 52ms (next.js: 10ms, application-code: 42ms)
+ GET / 200 in 53ms (next.js: 1.3ms, application-code: 52ms)
+ GET /admin 200 in 53ms (next.js: 1.2ms, application-code: 52ms)
+ GET /admin/articles 200 in 44ms (next.js: 1.4ms, application-code: 42ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 42ms (next.js: 9ms, application-code: 33ms)
+ GET /article/getting-up-and-running-4?preview=1 200 in 193ms (next.js: 11ms, application-code: 181ms)
+ GET /article/getting-up-and-running 200 in 48ms (next.js: 9ms, application-code: 38ms)
+ GET / 200 in 71ms (next.js: 1.1ms, application-code: 70ms)
+ GET /notes 200 in 31ms (next.js: 1.5ms, application-code: 30ms)
+ GET / 200 in 38ms (next.js: 3ms, application-code: 35ms)
+ GET / 200 in 38ms (next.js: 1.2ms, application-code: 36ms)
+ GET / 200 in 47ms (next.js: 1.7ms, application-code: 46ms)
+ GET / 200 in 35ms (next.js: 1.3ms, application-code: 34ms)
+ GET / 200 in 154ms (next.js: 1.0ms, application-code: 153ms)
+✓ Compiled in 71ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 154ms (next.js: 13ms, application-code: 141ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 153ms (next.js: 33ms, application-code: 121ms)
+ GET / 200 in 97ms (next.js: 10ms, application-code: 87ms)
+ GET / 200 in 6ms (next.js: 1.2ms, application-code: 5ms)
+ GET / 200 in 37ms (next.js: 1.8ms, application-code: 36ms)
+ GET /notes 200 in 30ms (next.js: 1.5ms, application-code: 29ms)
+ GET /notes/studio 200 in 31ms (next.js: 1.6ms, application-code: 29ms)
+ GET / 200 in 41ms (next.js: 1.2ms, application-code: 40ms)
+✓ Compiled in 40ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 147ms (next.js: 12ms, application-code: 135ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 111ms (next.js: 4ms, application-code: 107ms)
+ GET / 200 in 176ms (next.js: 1.8ms, application-code: 174ms)
+✓ Compiled in 44ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 123ms (next.js: 12ms, application-code: 111ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 92ms (next.js: 3ms, application-code: 88ms)
+ GET / 200 in 153ms (next.js: 2ms, application-code: 151ms)
+✓ Compiled in 46ms
+⨯ ReferenceError: articlePage is not defined
+    at HomePage (src\app\(dub)\page.tsx:18:25)
+  16 |   searchParams: Promise<{ topic?: string; articlePage?: string }>;
+  17 | }) {
+> 18 |   const page = parseInt(articlePage || "1", 10);
+     |                         ^
+  19 |   const pageSize = 3;
+  20 |   const skip = (page - 1) * pageSize;
+  21 | {
+  digest: '1851527791'
+}
+ GET / 200 in 149ms (next.js: 1.5ms, application-code: 147ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 117ms (next.js: 9ms, application-code: 107ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 87ms (next.js: 3ms, application-code: 84ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ ReferenceError: articlePage is not defined
+    at HomePage (src\app\(dub)\page.tsx:18:25)
+  16 |   searchParams: Promise<{ topic?: string; articlePage?: string }>;
+  17 | }) {
+> 18 |   const page = parseInt(articlePage || "1", 10);
+     |                         ^
+  19 |   const pageSize = 3;
+  20 |   const skip = (page - 1) * pageSize;
+  21 | {
+  digest: '1851527791'
+}
+✓ Compiled in 68ms
+ GET / 500 in 66ms (next.js: 1.2ms, application-code: 65ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 114ms (next.js: 10ms, application-code: 104ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 113ms (next.js: 33ms, application-code: 80ms)
+✓ Compiled in 46ms
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 313ms (next.js: 11ms, application-code: 303ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 312ms (next.js: 38ms, application-code: 274ms)
+ GET / 200 in 245ms (next.js: 1.3ms, application-code: 244ms)
+ GET / 200 in 155ms (next.js: 1.0ms, application-code: 154ms)
+ GET /?articlePage=2 200 in 48ms (next.js: 1.5ms, application-code: 46ms)
+ GET /?articlePage=3 200 in 42ms (next.js: 1.5ms, application-code: 40ms)
+✓ Compiled in 72ms
+ GET /?articlePage=4 200 in 39ms (next.js: 1.3ms, application-code: 38ms)
+ GET /?articlePage=5 200 in 44ms (next.js: 1.2ms, application-code: 43ms)
+✓ Compiled in 74ms
+✓ Compiled in 49ms
+ GET /?articlePage=4 200 in 41ms (next.js: 1.1ms, application-code: 39ms)
+ GET /?articlePage=3 200 in 46ms (next.js: 1.3ms, application-code: 45ms)
+ GET /?articlePage=2 200 in 40ms (next.js: 1.5ms, application-code: 39ms)
+ GET /?articlePage=1 200 in 39ms (next.js: 1.4ms, application-code: 38ms)
+ GET /article/getting-up-and-running 200 in 60ms (next.js: 11ms, application-code: 49ms)
+ GET /notes 307 in 54ms (next.js: 2ms, application-code: 51ms)
+✓ Compiled in 33ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 145ms (next.js: 11ms, application-code: 134ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 105ms (next.js: 6ms, application-code: 99ms)
+ GET /?articlePage=1 200 in 173ms (next.js: 1.7ms, application-code: 172ms)
+✓ Compiled in 43ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 114ms (next.js: 10ms, application-code: 104ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 86ms (next.js: 4ms, application-code: 82ms)
+ GET /?articlePage=1 200 in 141ms (next.js: 1.2ms, application-code: 140ms)
+✓ Compiled in 63ms
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 141ms (next.js: 9ms, application-code: 131ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 140ms (next.js: 29ms, application-code: 111ms)
+ GET /?articlePage=1 200 in 81ms (next.js: 5ms, application-code: 75ms)
+✓ Compiled in 48ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 170ms (next.js: 12ms, application-code: 158ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 171ms (next.js: 30ms, application-code: 141ms)
+ GET /?articlePage=1 200 in 84ms (next.js: 3ms, application-code: 81ms)
+✓ Compiled in 54ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 147ms (next.js: 9ms, application-code: 138ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 146ms (next.js: 28ms, application-code: 118ms)
+ GET /?articlePage=1 200 in 79ms (next.js: 2ms, application-code: 76ms)
+ GET /article/getting-up-and-running 200 in 63ms (next.js: 11ms, application-code: 52ms)
+ GET /admin 307 in 45ms (next.js: 1.8ms, application-code: 44ms)
+ GET / 200 in 56ms (next.js: 1.2ms, application-code: 55ms)
+ GET /article/getting-up-and-running-3 200 in 56ms (next.js: 10ms, application-code: 46ms)
+ GET /article/getting-up-and-running-3 200 in 45ms (next.js: 10ms, application-code: 35ms)
+ GET /article/getting-up-and-running-3 200 in 43ms (next.js: 9ms, application-code: 34ms)
+✓ Compiled in 74ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 176ms (next.js: 14ms, application-code: 161ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 110ms (next.js: 7ms, application-code: 103ms)
+ GET /article/getting-up-and-running-3 200 in 227ms (next.js: 16ms, application-code: 210ms)
+ GET / 200 in 50ms (next.js: 1.0ms, application-code: 49ms)
+✓ Compiled in 38ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 167ms (next.js: 10ms, application-code: 157ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 131ms (next.js: 7ms, application-code: 124ms)
+ GET / 200 in 214ms (next.js: 1.7ms, application-code: 213ms)
+ GET /article/getting-up-and-running-3 200 in 55ms (next.js: 9ms, application-code: 46ms)
+ GET / 200 in 190ms (next.js: 1.1ms, application-code: 189ms)
+ GET /register 200 in 60ms (next.js: 20ms, application-code: 41ms)
+ GET /article/getting-up-and-running 200 in 123ms (next.js: 8ms, application-code: 115ms)
+✓ Compiled in 86ms
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 149ms (next.js: 12ms, application-code: 137ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 102ms (next.js: 5ms, application-code: 97ms)
+ GET /article/getting-up-and-running-3 200 in 197ms (next.js: 13ms, application-code: 184ms)
+✓ Compiled in 73ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 188ms (next.js: 11ms, application-code: 177ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 187ms (next.js: 37ms, application-code: 150ms)
+ GET /article/getting-up-and-running-3 200 in 130ms (next.js: 13ms, application-code: 117ms)
+ GET /article/getting-up-and-running-3 200 in 103ms (next.js: 10ms, application-code: 93ms)
+ GET / 200 in 71ms (next.js: 1.3ms, application-code: 69ms)
+ GET /article/getting-up-and-running 200 in 56ms (next.js: 10ms, application-code: 47ms)
+ GET /article/getting-up-and-running 200 in 107ms (next.js: 9ms, application-code: 98ms)
+ GET /article/getting-up-and-running 200 in 94ms (next.js: 8ms, application-code: 86ms)
+ GET /tag/deployment 200 in 428ms (next.js: 389ms, application-code: 39ms)
+ GET / 200 in 52ms (next.js: 1.4ms, application-code: 50ms)
+✓ Compiled in 78ms
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 127ms (next.js: 11ms, application-code: 116ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 96ms (next.js: 3ms, application-code: 93ms)
+ GET / 200 in 155ms (next.js: 1.3ms, application-code: 153ms)
+✓ Compiled in 38ms
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 140ms (next.js: 9ms, application-code: 131ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 140ms (next.js: 28ms, application-code: 111ms)
+ GET / 200 in 94ms (next.js: 5ms, application-code: 89ms)
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\marcK\AppData\Local\Temp\next-panic-28aa39fc0737922f9c118567a3aa15ad.log.
+
+To help make Turbopack better, report this error by clicking here: https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20CJS%20module%20can%27t%20be%20async.&body=Turbopack%20version%3A%20%6054b876b6%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0ACJS%20module%20can%27t%20be%20async.%0A%0ADebug%20info%3A%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aclient_changed%20failed%0A-%20Execution%20of%20%2AProject%3A%3Aclient_changed%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aclient_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aapp_entry_chunks%20failed%0A-%20Execution%20of%20entry_chunk_group_asset%20failed%0A-%20Execution%20of%20%3CNodeJsChunkingContext%20as%20ChunkingContext%3E%3A%3Aentry_chunk_group%20failed%0A-%20Execution%20of%20make_chunks%20failed%0A-%20Execution%20of%20batch_chunk_items_with_info_with_type%20failed%0A-%20Execution%20of%20chunk_items_with_info_with_type%20failed%0A-%20Execution%20of%20batch_size%20failed%0A-%20Execution%20of%20%3CEcmascriptChunkType%20as%20ChunkType%3E%3A%3Achunk_item_size%20failed%0A-%20Execution%20of%20%3CEcmascriptModuleAsset%20as%20EcmascriptChunkPlaceable%3E%3A%3Achunk_item_content%20failed%0A-%20Execution%20of%20EcmascriptChunkItemContent%3A%3Anew%20failed%0A-%20CJS%20module%20can%27t%20be%20async.%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace
+-----
+
+✓ Compiled in 65ms
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+
+-----
+[1m[31mFATAL[39m[0m: An unexpected Turbopack error occurred. A panic log has been written to C:\Users\marcK\AppData\Local\Temp\next-panic-28aa39fc0737922f9c118567a3aa15ad.log.
+
+To help make Turbopack better, report this error by clicking here: https://bugs.nextjs.org/search?category=turbopack-error-report&title=Turbopack%20Error%3A%20CJS%20module%20can%27t%20be%20async.&body=Turbopack%20version%3A%20%6054b876b6%60%0ANext.js%20version%3A%20%600.0.0%60%0A%0AError%20message%3A%0A%60%60%60%0ACJS%20module%20can%27t%20be%20async.%0A%0ADebug%20info%3A%0A-%20Execution%20of%20%3CAppEndpoint%20as%20Endpoint%3E%3A%3Aclient_changed%20failed%0A-%20Execution%20of%20%2AProject%3A%3Aclient_changed%20failed%0A-%20Execution%20of%20%2AAppEndpointOutput%3A%3Aclient_assets%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aoutput%20failed%0A-%20Execution%20of%20AppEndpoint%3A%3Aapp_entry_chunks%20failed%0A-%20Execution%20of%20entry_chunk_group_asset%20failed%0A-%20Execution%20of%20%3CNodeJsChunkingContext%20as%20ChunkingContext%3E%3A%3Aentry_chunk_group%20failed%0A-%20Execution%20of%20make_chunks%20failed%0A-%20Execution%20of%20batch_chunk_items_with_info_with_type%20failed%0A-%20Execution%20of%20chunk_items_with_info_with_type%20failed%0A-%20Execution%20of%20batch_size%20failed%0A-%20Execution%20of%20%3CEcmascriptChunkType%20as%20ChunkType%3E%3A%3Achunk_item_size%20failed%0A-%20Execution%20of%20%3CEcmascriptModuleAsset%20as%20EcmascriptChunkPlaceable%3E%3A%3Achunk_item_content%20failed%0A-%20Execution%20of%20EcmascriptChunkItemContent%3A%3Anew%20failed%0A-%20CJS%20module%20can%27t%20be%20async.%0A%60%60%60&labels=Turbopack,Turbopack%20Panic%20Backtrace
+-----
+
+⨯ ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  [90m71 |[0m
+  [90m72 |[0m       <[33mHomeAuthClient[0m isLoggedIn={!!session?.user} />
+[31m[1m>[0m [90m73 |[0m       <section className=[32m"relative overflow-hidden"[0m>
+  [90m   |[0m                [31m[1m^^^^^^^^^[0m
+  [90m74 |[0m         <div aria-hidden=[32m"true"[0m className=[32m"dub-glow absolute inset-0"[0m />
+  [90m75 |[0m         <div aria-hidden=[32m"true"[0m className=[32m"dub-grid absolute inset-0 opacity-60"[0m />
+  [90m76 |[0m         <div className=[32m"relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...[0m
+
+Parsing ecmascript source code failed
+
+
+✓ Compiled in 438ms
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+ GET / 500 in 799ms (next.js: 708ms, application-code: 91ms)
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+[browser] ./src/app/(dub)/page.tsx:73:16
+Error: Expected ';', '}' or <eof>
+  71 |
+  72 |       <HomeAuthClient isLoggedIn={!!session?.user} />
+> 73 |       <section className="relative overflow-hidden">
+     |                ^^^^^^^^^
+  74 |         <div aria-hidden="true" className="dub-glow absolute inset-0" />
+  75 |         <div aria-hidden="true" className="dub-grid absolute inset-0 opacity-60" />
+  76 |         <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-16 md:px-6 md:pb-20 md:pt...
+
+Parsing ecmascript source code failed 
+✓ Compiled in 107ms
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 434ms (next.js: 7ms, application-code: 428ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 463ms (next.js: 7ms, application-code: 456ms)
+ GET /admin/articles/cmwwgsx9x000d45o07fq7igc6 200 in 532ms (next.js: 9ms, application-code: 523ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 496ms (next.js: 1.1ms, application-code: 495ms)
+ GET / 200 in 397ms (next.js: 3ms, application-code: 394ms)
+ GET / 200 in 346ms (next.js: 7ms, application-code: 340ms)
+ GET / 200 in 154ms (next.js: 1.0ms, application-code: 153ms)
+ GET / 200 in 177ms (next.js: 1.0ms, application-code: 176ms)
+ GET /admin 200 in 95ms (next.js: 1.4ms, application-code: 93ms)
+ GET /login 200 in 34ms (next.js: 6ms, application-code: 28ms)
+ POST /admin 200 in 178ms (next.js: 0.9ms, application-code: 177ms)
+  └─ ƒ <inline action>() in 32ms src/app/admin/layout.tsx
+ GET /admin 200 in 19ms (next.js: 1.3ms, application-code: 18ms)
+ GET /login 200 in 26ms (next.js: 1.5ms, application-code: 25ms)
+ GET /login 200 in 20ms (next.js: 1.8ms, application-code: 18ms)
+ GET /login 200 in 37ms (next.js: 1.1ms, application-code: 36ms)
+ GET / 200 in 174ms (next.js: 0.9ms, application-code: 173ms)
+ GET /article/getting-up-and-running 200 in 58ms (next.js: 10ms, application-code: 48ms)
+ GET / 200 in 45ms (next.js: 1.2ms, application-code: 44ms)
+ GET / 200 in 233ms (next.js: 1.2ms, application-code: 231ms)
+ GET /notes 200 in 33ms (next.js: 1.2ms, application-code: 32ms)
+ GET /login 200 in 52ms (next.js: 1.8ms, application-code: 50ms)
+ GET /login 200 in 32ms (next.js: 1.7ms, application-code: 30ms)
+ GET /register 200 in 21ms (next.js: 1.7ms, application-code: 19ms)
+[31m[auth][error][0m CredentialsSignin: Read more at https://errors.authjs.dev#credentialssignin
+    at Module.callback (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_@auth_core_1tplxajacytne._.js:1182:30)
+    at async AuthInternal (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_@auth_core_1tplxajacytne._.js:2511:24)
+    at async Auth (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_@auth_core_1tplxajacytne._.js:350:34)
+    at async signIn (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\[root-of-the-server]__14s5ecd6oam17._.js:323:17)
+    at async login (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\_0_bt5zmqvk5hu._.js:70:9)
+    at async executeActionAndPrepareForRender (c:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:102:7916)
+    at async c:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:102:4545
+    at async handleAction (c:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:101:25072)
+    at async renderAppPage (c:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:323:4492)
+    at async doRender (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0y69-7r1k6_fr._.js:657:32)
+    at async responseGenerator (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0y69-7r1k6_fr._.js:1022:36)
+    at async AppPageRouteModule.handleResponse (c:\dev\dubeune-net\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:367:94279)
+    at async handleResponse (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0y69-7r1k6_fr._.js:1116:36)
+    at async handleRequest (c:\dev\dubeune-net\.next\dev\server\chunks\ssr\node_modules_next_dist_0y69-7r1k6_fr._.js:1602:20)
+    at async DevServer.renderToResponseWithComponentsImpl (c:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1773:9)
+    at async DevServer.renderPageComponent (c:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1832:24)
+    at async DevServer.renderToResponseImpl (c:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1875:36)
+    at async DevServer.pipeImpl (c:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1289:25)
+    at async NextNodeServer.handleCatchallRenderRequest (c:\dev\dubeune-net\node_modules\next\dist\server\next-server.js:340:17)
+    at async DevServer.handleRequestImpl (c:\dev\dubeune-net\node_modules\next\dist\server\base-server.js:1011:17)
+    at async c:\dev\dubeune-net\node_modules\next\dist\server\dev\next-dev-server.js:387:20
+    at async Span.traceAsyncFn (c:\dev\dubeune-net\node_modules\next\dist\trace\trace.js:168:20)
+    at async DevServer.handleRequest (c:\dev\dubeune-net\node_modules\next\dist\server\dev\next-dev-server.js:383:24)
+    at async invokeRender (c:\dev\dubeune-net\node_modules\next\dist\server\lib\router-server.js:363:21)
+    at async handleRequest (c:\dev\dubeune-net\node_modules\next\dist\server\lib\router-server.js:567:24)
+    at async requestHandlerImpl (c:\dev\dubeune-net\node_modules\next\dist\server\lib\router-server.js:636:13)
+    at async Server.requestListener (c:\dev\dubeune-net\node_modules\next\dist\server\lib\start-server.js:210:13)
+ GET /login?error=1 200 in 30ms (next.js: 1.0ms, application-code: 29ms)
+ POST /login 200 in 309ms (next.js: 1.0ms, application-code: 308ms)
+  └─ ƒ <inline action>({}) in 260ms src/app/login/page.tsx
+ GET /admin 200 in 114ms (next.js: 1.0ms, application-code: 113ms)
+ POST /login?error=1 200 in 412ms (next.js: 1.0ms, application-code: 411ms)
+  └─ ƒ <inline action>({}) in 278ms src/app/login/page.tsx
+ GET /notes 200 in 43ms (next.js: 1.1ms, application-code: 42ms)
+ GET /notes/studio 200 in 32ms (next.js: 1.6ms, application-code: 30ms)
+ POST /notes/studio 200 in 23ms (next.js: 1.3ms, application-code: 22ms)
+  └─ ƒ saveManuscriptAsArticle({"html":"<p>The website continues to make steady, meaningful progress as its core features and overall structure come together. Each phase of development is bringing the platform closer to launch, establishing a solid digital foundation that reflects both technical growth and thoughtful execution.</p><p>Alongside building out the site, my primary objective is to pursue both the Google AI Professional Certificate and Salesforce Trailhead certifications simultaneously. Taking on both tracks concurrently allows me to deepen my technical fluency across complementary disciplines while maintaining momentum on active projects.</p><p>As artificial intelligence becomes increasingly ubiquitous across modern workplaces, staying well-informed and operating within established best practices is essential. Understanding how to evaluate, integrate, and govern emerging AI tools responsibly ensures that technology decisions remain strategic, ethical, and practical.</p><p>At the same time, current openings on the Obama Presidential Center job boards consistently highlight Salesforce as a key qualification. Recognizing this direct market demand reinforces the value of pairing foundational AI literacy with hands-on CRM expertise to remain competitive for mission-driven operational and engagement roles.</p><p>Ultimately, these combined efforts are designed to build lasting professional momentum. By finishing the current year with focused skill development and active project delivery, I am positioning myself to enter 2027 on significantly stronger footing than how I am concluding 2026.</p><h3>How to combine tools for long term learning.</h3><p>Signing up at `[developer.salesforce.com/signup](https://developer.salesforce.com/signup)` gives you a free **Salesforce Developer Edition (DE) org**. For a long-term learner, **a Developer Edition org is the better home for persistent projects and custom builds**, while **Trailhead Playgrounds are best for structured, step-by-step guided challenges**. Using both together—keeping a clean Developer Edition org for your own projects and using Trailhead Playgrounds for guided exercises—gives you the best setup.</p><p>---</p><p>### Conditions &amp; What You Get with Developer Edition</p><p>* **Cost &amp; Access:** Free to sign up for and use for development, testing, and learning. You need a valid email address and a unique username formatted like an email address (one that isn't already in use on another Salesforce org).<br>* **Expiration / Activity Rule:** It does not have a fixed trial countdown like a 30-day evaluation org, **provided you actively use it** (Salesforce documentation notes logging in regularly—such as at least once every 6 months—so inactive orgs aren't reclaimed).<br>* **Platform Capabilities:** Gives you a full Salesforce environment—including clicks-and-code customization, Apex/LWC/Flow, APIs, and access to modern platform features like Data Cloud and Agentforce—subject to developer edition storage, user license, and API limits rather than enterprise production scale.<br>* **Not a Production Replacement:** Designed for learning, prototyping, and building apps—not running live enterprise production workloads or replacing real sandboxes spawned from a production org.</p><p>---</p><p>Developer Edition vs. Trailhead Playground</p><p>Both are built on Salesforce's Developer Edition foundation, but they serve different roles in your workflow:</p><p>| Feature / Aspect | Salesforce Developer Edition Org | Trailhead Playground (TP) |<br>| --- | --- | --- |<br>| **Primary Purpose** | Personal long-term build space, custom apps, API/integration experiments, and portfolio work. | Guided hands-on challenges inside Trailhead modules. |<br>| **Preloaded Trailhead Setup** | Clean slate (standard org setup without Trailhead challenge packages). | Includes Trailhead sample data and a checking package used to verify module steps. |<br>| **Longevity &amp; Workflow** | Meant to stick around as your persistent sandbox/notebook org while kept active. | Easy to spin up or reset/discard as you move through different learning modules. |<br>| **Trailhead Compatibility** | Can be connected to your Trailhead account when needed, though some badges expect a fresh playground or special org. | Built directly into Trailhead and easy to launch or swap from hands-on challenges. |</p><p>---</p><p>### Which Fits Long-Term for a Learner?</p><p>* **For long-term building and retention:** **Developer Edition** wins. Because it isn't tied to a single disposable training exercise, it works well as a dedicated environment where you model real workflows, test integrations, or build something you can point to later without Trailhead sample clutter getting in the way.<br>* **For structured skill building:** **Trailhead Playgrounds** are ideal when following guided modules step by step. If a challenge breaks or requires specific test records, spinning up a fresh playground avoids polluting your long-term build org.<br>* **Practical habit:** Sign up for your Developer Edition org so you have a permanent home base, link it to your Trailhead profile if you like, and use Trailhead Playgrounds whenever a module calls for hands-on verification.</p><ol><li><p>[1]</p></li></ol><p></p>","noteIds":[],"title":"Getting up and running"}) in 16ms src/app/(dub)/notes/actions.ts
+ GET /admin/articles/cmwwlafma000f45o0lk91x9u1 200 in 59ms (next.js: 10ms, application-code: 49ms)
+ GET /article/getting-up-and-running-5?preview=1 200 in 199ms (next.js: 12ms, application-code: 188ms)
+ GET / 200 in 56ms (next.js: 1.3ms, application-code: 54ms)
+ GET /notes 200 in 32ms (next.js: 1.3ms, application-code: 30ms)
+ GET /notes/studio 200 in 31ms (next.js: 1.5ms, application-code: 30ms)
+✓ Compiled in 57ms
+✓ Compiled in 53ms
+ GET /admin/articles/cmwwlafma000f45o0lk91x9u1 200 in 195ms (next.js: 40ms, application-code: 155ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 198ms (next.js: 16ms, application-code: 183ms)
+ GET /notes/studio 200 in 120ms (next.js: 9ms, application-code: 112ms)
+ GET /notes/studio 307 in 60ms (next.js: 1.1ms, application-code: 59ms)
+✓ Compiled in 42ms
+ GET /notes/studio 200 in 167ms (next.js: 1.4ms, application-code: 166ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 141ms (next.js: 12ms, application-code: 129ms)
+ GET /admin/articles/cmwwlafma000f45o0lk91x9u1 200 in 107ms (next.js: 4ms, application-code: 103ms)
+ GET /notes/studio 200 in 72ms (next.js: 1.4ms, application-code: 70ms)
+ GET / 200 in 43ms (next.js: 1.6ms, application-code: 41ms)
+ GET /notes 200 in 30ms (next.js: 1.9ms, application-code: 28ms)
+ GET /admin 200 in 91ms (next.js: 1.3ms, application-code: 90ms)
+ GET /notes 200 in 41ms (next.js: 1.6ms, application-code: 40ms)
+ GET /notes/studio 200 in 29ms (next.js: 3ms, application-code: 26ms)
+✓ Compiled in 75ms
+ GET /notes 200 in 182ms (next.js: 1.4ms, application-code: 181ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 160ms (next.js: 13ms, application-code: 147ms)
+ GET /admin/articles/cmwwlafma000f45o0lk91x9u1 200 in 125ms (next.js: 5ms, application-code: 121ms)
+ POST /notes 200 in 25ms (next.js: 1.1ms, application-code: 24ms)
+  └─ ƒ saveNote({"body":"The US will no longer mint pennies","color":"default","items":[],"...":"6 items not stringified"}) in 16ms src/app/(dub)/notes/actions.ts
+ GET /notes/studio 200 in 31ms (next.js: 1.8ms, application-code: 29ms)
+ GET /notes/studio 200 in 65ms (next.js: 1.0ms, application-code: 64ms)
+✓ Compiled in 49ms
+✓ Compiled in 60ms
+ GET /notes/studio 200 in 174ms (next.js: 2.0ms, application-code: 172ms)
+ GET /admin/articles/cmwwgkvce000b45o0mqku8u67 200 in 147ms (next.js: 15ms, application-code: 132ms)
+ GET /admin/articles/cmwwlafma000f45o0lk91x9u1 200 in 102ms (next.js: 5ms, application-code: 97ms)
+✓ Compiled in 56ms
+✓ Compiled in 94ms
+✓ Compiled in 53ms
+✓ Compiled in 57ms
+ GET /notes/studio 200 in 133ms (next.js: 3ms, application-code: 129ms)
+ GET /notes/studio 307 in 73ms (next.js: 0.9ms, application-code: 72ms)
+ GET /login 200 in 35ms (next.js: 1.1ms, application-code: 34ms)
+ GET /notes/studio 307 in 61ms (next.js: 0.9ms, application-code: 61ms)
+⨯ Error [ZodError]: [
+  {
+    "expected": "array",
+    "code": "invalid_type",
+    "path": [
+      "items"
+    ],
+    "message": "Invalid input: expected array, received undefined"
+  },
+  {
+    "code": "invalid_value",
+    "values": [
+      "default",
+      "red",
+      "orange",
+      "yellow",
+      "green",
+      "teal",
+      "blue",
+      "violet",
+      "pink"
+    ],
+    "path": [
+      "color"
+    ],
+    "message": "Invalid option: expected one of \"default\"|\"red\"|\"orange\"|\"yellow\"|\"green\"|\"teal\"|\"blue\"|\"violet\"|\"pink\""
+  },
+  {
+    "expected": "array",
+    "code": "invalid_type",
+    "path": [
+      "labels"
+    ],
+    "message": "Invalid input: expected array, received undefined"
+  },
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "sourceUrl"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  },
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "sourceName"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  }
+]
+    at saveNote (src\app\(dub)\notes\actions.ts:39:24)
+  37 | export async function saveNote(input: SaveNoteInput): Promise<NoteDTO> {
+  38 |   const user = await me();
+> 39 |   const d = saveSchema.parse(input);
+     |                        ^
+  40 |   const sourceUrl = d.sourceUrl ? safeUrl(d.sourceUrl) : null;
+  41 |   if (d.sourceUrl && !sourceUrl) throw new Error("Source must be a valid http(s) link.");
+  42 |   const labels = [...new Set(d.labels.map((l) => l.toLowerCase()))]; {
+  digest: '818252928'
+}
+ POST /notes/studio 500 in 453ms (next.js: 1.2ms, application-code: 452ms)
+  └─ ƒ saveNote({"body":"This is the first test note.","kind":"TEXT","title":"Trial"}) in 12ms src/app/(dub)/notes/actions.ts
+[browser] Save failed: ZodError: [
+  {
+    "expected": "array",
+    "code": "invalid_type",
+    "path": [
+      "items"
+    ],
+    "message": "Invalid input: expected array, received undefined"
+  },
+  {
+    "code": "invalid_value",
+    "values": [
+      "default",
+      "red",
+      "orange",
+      "yellow",
+      "green",
+      "teal",
+      "blue",
+      "violet",
+      "pink"
+    ],
+    "path": [
+      "color"
+    ],
+    "message": "Invalid option: expected one of \"default\"|\"red\"|\"orange\"|\"yellow\"|\"green\"|\"teal\"|\"blue\"|\"violet\"|\"pink\""
+  },
+  {
+    "expected": "array",
+    "code": "invalid_type",
+    "path": [
+      "labels"
+    ],
+    "message": "Invalid input: expected array, received undefined"
+  },
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "sourceUrl"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  },
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "sourceName"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  }
+]
+    at saveNote (src\app\(dub)\notes\actions.ts:39:24)
+  37 | export async function saveNote(input: SaveNoteInput): Promise<NoteDTO> {
+  38 |   const user = await me();
+> 39 |   const d = saveSchema.parse(input);
+     |                        ^
+  40 |   const sourceUrl = d.sourceUrl ? safeUrl(d.sourceUrl) : null;
+  41 |   if (d.sourceUrl && !sourceUrl) throw new Error("Source must be a valid http(s) link.");
+  42 |   const labels = [...new Set(d.labels.map((l) => l.toLowerCase()))]; (../../../C:/dev/dubeune-net/src/components/notes/StudioApp.tsx:145:15)
+ GET /admin 200 in 196ms (next.js: 3ms, application-code: 194ms)
+ GET /notes/studio 200 in 46ms (next.js: 1.3ms, application-code: 45ms)
+ GET / 200 in 53ms (next.js: 1.4ms, application-code: 52ms)
+ GET /admin 200 in 135ms (next.js: 2ms, application-code: 133ms)
+ GET / 200 in 61ms (next.js: 3ms, application-code: 58ms)
+ GET /admin 200 in 61ms (next.js: 2ms, application-code: 59ms)
+ GET /notes 200 in 46ms (next.js: 1.4ms, application-code: 45ms)
+ GET /admin 200 in 218ms (next.js: 1.3ms, application-code: 216ms)
+ GET /notes/studio 307 in 69ms (next.js: 3ms, application-code: 66ms)
+ GET /admin/users 200 in 50ms (next.js: 8ms, application-code: 42ms)
+ POST /admin/users 200 in 79ms (next.js: 1.1ms, application-code: 78ms)
+  └─ ƒ updateUserRole({}) in 20ms src/app/admin/actions.ts
+ POST /admin/users 200 in 55ms (next.js: 1.0ms, application-code: 54ms)
+  └─ ƒ updateUserRole({}) in 9ms src/app/admin/actions.ts
+ POST /admin/users 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+  └─ ƒ updateUserRole({}) in 7ms src/app/admin/actions.ts
+ POST /admin/users 200 in 50ms (next.js: 1.1ms, application-code: 49ms)
+  └─ ƒ updateUserRole({}) in 8ms src/app/admin/actions.ts
+ POST /admin/users 200 in 48ms (next.js: 1.1ms, application-code: 47ms)
+  └─ ƒ updateUserRole({}) in 8ms src/app/admin/actions.ts
+ POST /admin/users 200 in 47ms (next.js: 1.1ms, application-code: 46ms)
+  └─ ƒ updateUserRole({}) in 7ms src/app/admin/actions.ts
+ GET /admin 200 in 47ms (next.js: 1.6ms, application-code: 45ms)
+ GET / 200 in 54ms (next.js: 1.4ms, application-code: 52ms)

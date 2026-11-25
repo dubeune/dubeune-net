@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+:root {
+  --background: #8e9aa6;
+  --foreground: #18181b;
+  --muted: #3f3f46;
+  --accent: #e50914;
+  --surface: #7f8b97;
+  --border: #6f7b87;
+
+  /* Light theme: flip the zinc scale so existing utility classes read correctly */
+  --color-zinc-50: #09090b;
+  --color-zinc-100: #18181b;
+  --color-zinc-200: #27272a;
+  --color-zinc-300: #18181b;
+  --color-zinc-400: #27272a;
+  --color-zinc-500: #3f3f46;
+  --color-zinc-600: #9f9fa9;
+  --color-zinc-700: #d4d4d8;
+  --color-zinc-800: #e4e4e7;
+  --color-zinc-900: #7f8b97;
+  --color-zinc-950: #a3aeb9;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-line: var(--border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-d-bg: var(--d-bg);
+  --color-d-panel: var(--d-panel);
+  --color-d-panel2: var(--d-panel2);
+  --color-d-line: var(--d-line);
+  --color-d-text: var(--d-text);
+  --color-d-muted: var(--d-muted);
+  --color-d-accent: var(--d-accent);
+  --color-d-accent-fg: var(--d-accent-fg);
+  --color-d-glass: var(--d-glass);
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+html {
+  color-scheme: light;
+  background: #8e9aa6;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Hide scrollbars on Netflix-style rows */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Article body typography (public page + editor) */
+.prose-article {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #27272a;
+}
+.prose-article > * + * {
+  margin-top: 1.25em;
+}
+.prose-article h2 {
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 2em;
+  color: #09090b;
+}
+.prose-article h3 {
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 1.6em;
+  color: #09090b;
+}
+.prose-article a {
+  color: #c8070f;
+  text-decoration: underline;
+}
+.prose-article ul {
+  list-style: disc;
+  padding-left: 1.5em;
+}
+.prose-article ol {
+  list-style: decimal;
+  padding-left: 1.5em;
+}
+.prose-article blockquote {
+  border-left: 4px solid var(--accent);
+  padding-left: 1em;
+  font-style: italic;
+  color: #09090b;
+}
+.prose-article img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+.prose-article hr {
+  border-color: var(--border);
+}
+
+.tiptap:focus {
+  outline: none;
+}
+.tiptap p.is-editor-empty:first-child::before {
+  color: #71717a;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Side cards slide in from the right */
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.slide-in-right {
+  animation: slide-in-right 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide-in-right {
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Dubeune "Linear" theme: obsidian by default, daylight on request.
+   Scoped to .dub so the legacy dashboard keeps its own look.
+   --------------------------------------------------------------------- */
+.dub {
+  --d-bg: #09142a; /* navy, 10% lightness */
+  --d-panel: #0e1b36;
+  --d-panel2: #15264a;
+  --d-line: rgba(255, 255, 255, 0.09);
+  --d-text: #fafafa;
+  --d-muted: #a1a1aa;
+  --d-accent: #818cf8;
+  --d-accent-fg: #0b0b12;
+  --d-glass: rgba(9, 20, 42, 0.72);
+  --nc-default: #0e1b36;
+  --nc-red: #3a1a1c;
+  --nc-orange: #3b2616;
+  --nc-yellow: #38301a;
+  --nc-green: #1a3223;
+  --nc-teal: #14313a;
+  --nc-blue: #1a2640;
+  --nc-violet: #2b1f45;
+  --nc-pink: #3d1d33;
+  background: var(--d-bg);
+  color: var(--d-text);
+  color-scheme: dark;
+}
+.dub[data-theme="light"] {
+  --d-bg: #fafafa;
+  --d-panel: #ffffff;
+  --d-panel2: #f4f4f5;
+  --d-line: rgba(0, 0, 0, 0.1);
+  --d-text: #09090b;
+  --d-muted: #52525b;
+  --d-accent: #4f46e5;
+  --d-accent-fg: #ffffff;
+  --d-glass: rgba(250, 250, 250, 0.78);
+  --nc-default: #ffffff;
+  --nc-red: #fee2e2;
+  --nc-orange: #ffedd5;
+  --nc-yellow: #fef9c3;
+  --nc-green: #dcfce7;
+  --nc-teal: #ccfbf1;
+  --nc-blue: #dbeafe;
+  --nc-violet: #ede9fe;
+  --nc-pink: #fce7f3;
+  color-scheme: light;
+}
+.dub *:focus-visible {
+  outline: 2px solid var(--d-accent);
+  outline-offset: 2px;
+}
+.dub ::selection {
+  background: color-mix(in srgb, var(--d-accent) 40%, transparent);
+}
+.dub-glow {
+  background:
+    radial-gradient(60% 50% at 50% 0%, color-mix(in srgb, var(--d-accent) 22%, transparent), transparent 70%),
+    radial-gradient(40% 40% at 90% 10%, color-mix(in srgb, #ec4899 12%, transparent), transparent 70%);
+}
+.dub-grid {
+  background-image:
+    linear-gradient(var(--d-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--d-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(70% 60% at 50% 0%, #000, transparent 75%);
+}
+.nc-default { background: var(--nc-default); }
+.nc-red { background: var(--nc-red); }
+.nc-orange { background: var(--nc-orange); }
+.nc-yellow { background: var(--nc-yellow); }
+.nc-green { background: var(--nc-green); }
+.nc-teal { background: var(--nc-teal); }
+.nc-blue { background: var(--nc-blue); }
+.nc-violet { background: var(--nc-violet); }
+.nc-pink { background: var(--nc-pink); }
+
+/* Manuscript editor typography */
+.manuscript {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+.manuscript > * + * { margin-top: 1em; }
+.manuscript h1, .manuscript h2, .manuscript h3 {
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.manuscript h1 { font-size: 1.8rem; }
+.manuscript h2 { font-size: 1.4rem; margin-top: 1.6em; }
+.manuscript h3 { font-size: 1.15rem; margin-top: 1.3em; }
+.manuscript ul { list-style: disc; padding-left: 1.4em; }
+.manuscript ol { list-style: decimal; padding-left: 1.4em; }
+.manuscript blockquote { border-left: 3px solid var(--d-accent); padding-left: 1em; color: var(--d-muted); font-style: italic; }
+.manuscript a { color: var(--d-accent); text-decoration: underline; }
+.manuscript p.is-editor-empty:first-child::before {
+  color: var(--d-muted); content: attr(data-placeholder); float: left; height: 0; pointer-events: none;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  .dub { background: #fff !important; color: #000 !important; }
+}
+
+/* Re-map the legacy (light-inverted) tokens inside the new theme so the dashboard,
+   editor and forms adopt obsidian/daylight without touching every class. */
+.dub {
+  --surface: var(--d-panel);
+  --border: var(--d-line);
+  --background: var(--d-bg);
+  --foreground: var(--d-text);
+  --muted: var(--d-muted);
+  --color-zinc-50: #fafafa;
+  --color-zinc-100: #f4f4f5;
+  --color-zinc-200: #e4e4e7;
+  --color-zinc-300: #d4d4d8;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-500: #8b8b94;
+  --color-zinc-600: #71717a;
+  --color-zinc-700: #2c4270;
+  --color-zinc-800: #1f3358;
+  --color-zinc-900: #15264a;
+  --color-zinc-950: #0e1b36;
+}
+.dub[data-theme="light"] {
+  --color-zinc-50: #09090b;
+  --color-zinc-100: #18181b;
+  --color-zinc-200: #27272a;
+  --color-zinc-300: #3f3f46;
+  --color-zinc-400: #52525b;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #a1a1aa;
+  --color-zinc-700: #d4d4d8;
+  --color-zinc-800: #e4e4e7;
+  --color-zinc-900: #f4f4f5;
+  --color-zinc-950: #fafafa;
+}
+.dub .prose-article,
+.dub .prose-article h2,
+.dub .prose-article h3,
+.dub .prose-article blockquote { color: var(--d-text); }
+.dub .prose-article a { color: var(--d-accent); }
+.dub input, .dub select, .dub textarea { color: var(--d-text); }
+.dub input::placeholder, .dub textarea::placeholder { color: var(--d-muted); }
+
+/* Motion + colour for the public directory */
+@keyframes dub-marquee { to { transform: translateX(-50%); } }
+.dub-marquee { animation: dub-marquee 45s linear infinite; width: max-content; }
+.dub-marquee:hover { animation-play-state: paused; }
+@keyframes dub-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.dub-rise { animation: dub-rise 600ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.dub-gradient-text {
+  background: linear-gradient(100deg, var(--d-text) 10%, #a78bfa 45%, #f472b6 70%, #fbbf24 95%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dub-marquee, .dub-rise { animation: none; }
+}

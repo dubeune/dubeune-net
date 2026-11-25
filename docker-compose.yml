@@ -1,0 +1,42 @@
+# Local development database (free, open-source PostgreSQL).
+#   docker compose up -d db      -> Postgres on localhost:5432
+#   docker compose --profile app up --build   -> also runs the production image on :3000
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dubeune
+      POSTGRES_PASSWORD: dubeune
+      POSTGRES_DB: dubeune
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dubeune"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    profiles: ["app"]
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:8080"
+    environment:
+      DATABASE_URL: postgresql://dubeune:dubeune@db:5432/dubeune?schema=public
+      AUTH_SECRET: ${AUTH_SECRET:-dev-only-secret-change-me}
+      AUTH_TRUST_HOST: "true"
+      SITE_URL: http://localhost:3000
+      STORAGE_DRIVER: local
+      UPLOAD_DIR: /app/uploads
+    volumes:
+      - uploads:/app/uploads
+
+volumes:
+  pgdata:
+  uploads:
