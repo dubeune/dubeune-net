@@ -52,7 +52,7 @@ export default async function HomePage({
         logoUrl: s.logoUrl,
         logoIsArt: s.logoIsArt,
         accent: s.accent,
-        topics: s.topics,
+        topics: JSON.parse(s.topics),
         // The lead resource of any publisher with 3+ links gets the wide spotlight.
         featured: i === 0 && s.links.length >= 3,
       };

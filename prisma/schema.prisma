@@ -3,7 +3,7 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
+  provider = "sqlite"
   url      = env("DATABASE_URL")
 }
 
@@ -155,7 +155,7 @@ model ResourceSource {
   logoUrl     String? // real site logo first, line art when there is none
   logoIsArt   Boolean        @default(false)
   accent      String         @default("#e50914")
-  topics      String[]
+  topics      String         @default("[]") // JSON array stored as string
   position    Int            @default(0)
   visible     Boolean        @default(true)
   links       ResourceLink[]
