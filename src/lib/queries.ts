@@ -52,9 +52,9 @@ export function searchArticles(q: string, take = 30) {
     where: {
       ...publicWhere(),
       OR: [
-        { title: { contains: q, mode: "insensitive" } },
-        { excerpt: { contains: q, mode: "insensitive" } },
-        { subtitle: { contains: q, mode: "insensitive" } },
+        { title: { contains: q } },
+        { excerpt: { contains: q } },
+        { subtitle: { contains: q } },
       ],
     },
     orderBy: newestFirst,

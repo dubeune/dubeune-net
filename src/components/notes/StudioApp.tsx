@@ -132,7 +132,7 @@ export function StudioApp({ notes, initialPicked }: { notes: NoteDTO[]; initialP
     setSavingNote(true);
     try {
       if (editingNote) {
-        const updated = await patchNote(editingNote.id, { title: editTitle, body: editBody });
+        const updated = await saveNote({ ...editingNote, title: editTitle, body: editBody });
         setAllNotes((all) => all.map((n) => (n.id === editingNote.id ? updated : n)));
       } else {
         const created = await saveNote({
@@ -428,13 +428,13 @@ export function StudioApp({ notes, initialPicked }: { notes: NoteDTO[]; initialP
         </div>
       </section>
 
-      {editingNote !== undefined && (
+      {editingNote !== null && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
           <div className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-d-line bg-d-panel p-6 shadow-xl">
             <div className="mb-6 flex items-center justify-between">
               <h2 className="text-xl font-bold">{editingNote ? "Edit note" : "Create new note"}</h2>
               <button
-                onClick={() => setEditingNote(undefined)}
+                onClick={() => setEditingNote(null)}
                 className="text-d-muted hover:text-d-text"
               >
                 ✕
@@ -466,7 +466,7 @@ export function StudioApp({ notes, initialPicked }: { notes: NoteDTO[]; initialP
 
               <div className="flex gap-2 justify-end pt-4 border-t border-d-line">
                 <button
-                  onClick={() => setEditingNote(undefined)}
+                  onClick={() => setEditingNote(null)}
                   className="rounded-lg border border-d-line bg-d-panel px-4 py-2 font-medium text-d-text hover:bg-d-panel2 transition"
                 >
                   Cancel

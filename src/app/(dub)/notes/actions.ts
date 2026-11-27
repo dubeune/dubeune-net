@@ -123,13 +123,14 @@ export async function clipFromLink(linkId: string) {
   await me();
   const l = await db.resourceLink.findUnique({ where: { id: linkId }, include: { source: true } });
   if (!l) return null;
+  const topics = typeof l.source.topics === "string" ? JSON.parse(l.source.topics) : l.source.topics;
   return {
     title: l.label,
     body: l.description ?? "",
     sourceUrl: l.url,
     sourceName: l.source.name,
     linkId: l.id,
-    labels: l.source.topics.map((t) => t.toLowerCase()),
+    labels: (Array.isArray(topics) ? topics : []).map((t) => t.toLowerCase()),
   };
 }
 

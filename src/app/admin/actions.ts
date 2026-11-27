@@ -217,7 +217,6 @@ export async function saveSection(formData: FormData): Promise<void> {
     if (ids.length) {
       await db.homeSectionItem.createMany({
         data: ids.map((articleId, position) => ({ sectionId: id, articleId, position })),
-        skipDuplicates: true,
       });
     }
   }

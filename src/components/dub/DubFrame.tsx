@@ -6,12 +6,17 @@ import { DubShell, type PaletteItem } from "./DubShell";
 export async function DubFrame({ children }: { children: React.ReactNode }) {
   const [sources, session] = await Promise.all([visibleSources(), auth()]);
 
+  const sourcesWithParsedTopics = sources.map(s => ({
+    ...s,
+    topics: typeof s.topics === "string" ? JSON.parse(s.topics) : s.topics,
+  }));
+
   const items: PaletteItem[] = [
     { id: "g-dir", label: "Resource directory", hint: "Page", group: "Go to", href: "/" },
     { id: "g-keep", label: "Carrie notebook", hint: "Page", group: "Go to", href: "/notes" },
     { id: "g-studio", label: "Paper & Article Studio", hint: "Page", group: "Go to", href: "/notes/studio" },
     { id: "g-dash", label: "Dashboard", hint: "Page", group: "Go to", href: "/admin" },
-    ...topicsOf(sources).map(([t, n]): PaletteItem => ({
+    ...topicsOf(sourcesWithParsedTopics).map(([t, n]): PaletteItem => ({
       id: `t-${t}`,
       label: t,
       hint: `${n} publishers`,

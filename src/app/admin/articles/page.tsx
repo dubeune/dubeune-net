@@ -23,7 +23,7 @@ export default async function ArticlesPage({
     where: {
       ...(user.role === "WRITER" ? { authorId: user.id } : {}),
       ...(status === "PUBLISHED" || status === "DRAFT" || status === "SCHEDULED" ? { status } : {}),
-      ...(q ? { title: { contains: q, mode: "insensitive" as const } } : {}),
+      ...(q ? { title: { contains: q } } : {}),
     },
     orderBy: { updatedAt: "desc" },
     take: 100,
