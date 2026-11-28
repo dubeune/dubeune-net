@@ -16,7 +16,7 @@ export async function seedResources(db: PrismaClient) {
         logoUrl: s.logoUrl,
         logoIsArt: s.logoIsArt,
         accent: s.accent,
-        topics: JSON.stringify(s.topics),
+        topics: s.topics,
         position,
         links: {
           create: s.links.map((l, i) => ({ ...l, position: i })),
