@@ -3,6 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AuthError } from "next-auth";
 import { auth, signIn } from "@/auth";
+import { GoogleSignInButton } from "@/components/auth/GoogleSignInButton";
 
 export const metadata: Metadata = { title: "Sign in" };
 export const dynamic = "force-dynamic";
@@ -67,6 +68,17 @@ export default async function LoginPage({
         <button className="w-full rounded-lg bg-d-accent px-4 py-2.5 font-semibold text-d-accent-fg hover:opacity-90 transition">
           Sign in
         </button>
+
+        <div className="relative my-4 flex items-center justify-center">
+          <div className="absolute inset-0 flex items-center">
+            <div className="w-full border-t border-d-line"></div>
+          </div>
+          <div className="relative bg-d-panel px-3 text-xs uppercase tracking-wider text-d-muted">
+            Or continue with
+          </div>
+        </div>
+
+        <GoogleSignInButton callbackUrl="/admin" />
 
         <div className="pt-2 border-t border-d-line/50 text-center text-sm text-d-muted">
           Don't have an account?{" "}

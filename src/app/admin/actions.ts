@@ -7,8 +7,8 @@ import { z } from "zod";
 import { auth } from "@/auth";
 import { db } from "@/lib/db";
 import { sanitizeHtml, toSlug } from "@/lib/utils";
+import type { Role } from "@prisma/client";
 
-type Role = "ADMIN" | "EDITOR" | "WRITER";
 export type FormState = { error?: string } | undefined;
 
 async function actor(roles?: Role[]) {

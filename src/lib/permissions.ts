@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 
-export type Role = "ADMIN" | "EDITOR" | "WRITER";
+export type Role = "ADMIN" | "EDITOR" | "WRITER" | "REVIEWER" | "MEMBER";
 
 /** Require a signed-in user (optionally with one of the given roles). */
 export async function requireUser(roles?: Role[]) {

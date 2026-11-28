@@ -11,6 +11,8 @@ enum Role {
   ADMIN
   EDITOR
   WRITER
+  REVIEWER
+  MEMBER
 }
 
 enum ArticleStatus {
@@ -32,18 +34,24 @@ enum SectionSource {
 }
 
 model User {
-  id           String    @id @default(cuid())
-  email        String    @unique
-  name         String
-  passwordHash String
-  role         Role      @default(WRITER)
-  bio          String?
-  avatarUrl    String?
-  location     String    @default("Earth")
-  createdAt    DateTime  @default(now())
-  articles     Article[]
-  notes        Note[]
-  labels       Label[]
+  id                 String    @id @default(cuid())
+  email              String    @unique
+  name               String
+  username           String?   @unique
+  passwordHash       String?
+  role               Role      @default(MEMBER)
+  bio                String?
+  avatarUrl          String?
+  location           String    @default("Earth")
+  status             String    @default("active")
+  mustChangePassword Boolean   @default(false)
+  emailVerifiedAt    DateTime?
+  lastLoginAt        DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @default(now()) @updatedAt
+  articles           Article[]
+  notes              Note[]
+  labels             Label[]
 }
 
 model Category {
