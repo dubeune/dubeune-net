@@ -39,6 +39,7 @@ model User {
   role         Role      @default(WRITER)
   bio          String?
   avatarUrl    String?
+  location     String    @default("Earth")
   createdAt    DateTime  @default(now())
   articles     Article[]
   notes        Note[]
